@@ -1,13 +1,19 @@
-# Videos Full HD del reporte de Arduino
+# Evidencias del reporte de Arduino
 
-La galería del archivo `02-reporte1.md` está configurada para **21 archivos MP4** por ahora.
+## Organización confirmada
 
-- Bloque 1: 10 videos (`arduino-01.mp4` a `arduino-10.mp4`).
-- Bloque 2: 6 videos disponibles (`arduino-11.mp4` a `arduino-16.mp4`): cuatro originales y dos copias repetidas de prácticas con condiciones. Falta identificar una grabación para completar los siete ejercicios.
-- Bloque 3: 5 videos (`arduino-18.mp4` a `arduino-22.mp4`), empezando con el **ejercicio 17, Inicio Servo**, cuyo archivo es `arduino-18.mp4`. El ejercicio de fuente externa sigue pendiente de grabación.
+| Bloque | Ejercicios | Evidencia |
+|---|---|---|
+| 1 | 00–09 | 10 videos según la organización del autor |
+| 2 | 10–16 | 7 espacios: 10–13 entradas digitales, 14 y 15 condiciones con dos videos reutilizados, 16 contador de LEDs |
+| 3 | 17–22 | 5 videos de servomotores para 17–21; 22 (fuente externa) sin grabación |
 
-En total son **19 grabaciones distintas + 2 repeticiones**.
+El reporte incluye **22 espacios de evidencia**, con **21 reproductores vinculados** y un espacio pendiente de asociación correcta para el video del **ejercicio 16 (contador de LEDs)**. Los 21 archivos de la selección disponible contienen 19 grabaciones distintas y dos repeticiones por condiciones.
 
-**No subas `arduino-17.mp4`**: era una tercera copia innecesaria de `arduino-12.mp4`. Importante: el nombre del archivo no equivale al número del ejercicio; el video real del ejercicio 17 está guardado como `arduino-18.mp4`.
+### Archivos
 
-Conserva los nombres de archivo al subirlos: el reporte enlaza estas rutas exactas. MP4 H.264, Full HD, orientación original.
+Subir como `arduino-01.mp4` hasta `arduino-16.mp4` y `arduino-18.mp4` hasta `arduino-22.mp4`, según lo vinculado en `02-reporte1.md`. **No subir `arduino-17.mp4` de la entrega anterior**: era una tercera copia de condiciones, no el contador.
+
+El archivo `arduino-18.mp4` corresponde al **ejercicio 17, Inicio Servo**. El nombre del archivo no equivale necesariamente al número de ejercicio.
+
+La grabación correcta para el ejercicio 16 necesita identificarse antes de enlazarla o renombrarla: no debe inventarse ni sustituirse por una repetición de condiciones.
