@@ -878,9 +878,9 @@ void loop()
 <a href="{{ '/assets/videos/arduino/arduino-04.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
 </article>
 <article class="av-card" data-arduino-video>
-<div class="av-head"><strong>Video 05 · grabación 10699</strong><small>1080p · H.264</small></div>
+<div class="av-head"><strong>Ejercicio 08 · Display de 7 segmentos</strong><small>Video 05 · 1080p</small></div>
 <div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-05.mp4</code></p>
-<video controls playsinline preload="none" class="portrait" aria-label="Video 05 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-05.mp4' | relative_url }}" type="video/mp4"></video></div>
+<video controls playsinline preload="none" class="portrait" aria-label="Ejercicio 08, display de 7 segmentos, grabación 10699" hidden><source src="{{ '/assets/videos/arduino/arduino-05.mp4' | relative_url }}" type="video/mp4"></video></div>
 <a href="{{ '/assets/videos/arduino/arduino-05.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
 </article>
 <article class="av-card" data-arduino-video>
