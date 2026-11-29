@@ -830,7 +830,8 @@ void loop()
 # Videos de las prácticas de Arduino
 
 <div id="arduino-videos-fullhd">
-<p>Se reúnen aquí <strong>19 videos distintos</strong> de las prácticas, organizados por el tipo de componentes y ejercicios que aparecen en las grabaciones. Los videos conservan su orientación y resolución Full HD; se cargan al reproducirlos para no hacer lenta la página.</p>
+<p>El reporte contiene <strong>23 ejercicios</strong> distribuidos en tres bloques. Las grabaciones disponibles se presentan una sola vez, sin duplicar evidencia para las prácticas equivalentes. Se han preparado <strong>19 videos distintos en Full HD</strong>; una grabación adicional sigue pendiente de identificar, y el ejercicio de servomotor con fuente externa no se grabó.</p>
+<p>Para facilitar la consulta, los videos se cargan únicamente al reproducirlos. Los números de video identifican grabaciones, mientras que los rangos de ejercicios corresponden al reporte escrito.</p>
 <style>
 #arduino-videos-fullhd .av-group{border:1px solid #d8e1e7;border-radius:12px;margin:18px 0;overflow:hidden;background:#fff}
 #arduino-videos-fullhd .av-group summary{padding:16px;font-weight:700;background:#f1f6f8;cursor:pointer}
@@ -849,7 +850,10 @@ void loop()
 @media(max-width:650px){#arduino-videos-fullhd .av-grid{grid-template-columns:1fr}}
 </style>
 
-<details class="av-group" open><summary>Bloque 1 · Primeras prácticas y salidas digitales (9 videos)</summary><p>Primeros programas y demostraciones con Arduino, señales digitales y LEDs.</p><div class="av-grid"><article class="av-card" data-arduino-video>
+<details class="av-group" open><summary>Bloque 1 · Ejercicios 00–09 · 10 videos</summary>
+<p>Diez ejercicios de introducción a Arduino, primeras salidas digitales, LEDs, display y contador. Se incluyen las diez grabaciones de este bloque.</p>
+<div class="av-grid">
+<article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 01</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-01.mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 01 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-01.mp4' | relative_url }}" type="video/mp4"></video></div>
@@ -902,14 +906,18 @@ void loop()
 <div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-09.mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 09 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-09.mp4' | relative_url }}" type="video/mp4"></video></div>
 <a href="{{ '/assets/videos/arduino/arduino-09.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
-</article></div></details>
-
-<details class="av-group"><summary>Bloque 2 · Botones y entradas digitales (5 videos)</summary><p>Montajes y pruebas con protoboard, pulsadores y lectura de entradas.</p><div class="av-grid"><article class="av-card" data-arduino-video>
+</article>
+<article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 10</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-10.mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 10 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-10.mp4' | relative_url }}" type="video/mp4"></video></div>
 <a href="{{ '/assets/videos/arduino/arduino-10.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
 </article>
+</div></details>
+
+<details class="av-group"><summary>Bloque 2 · Ejercicios 10–16 · 4 videos disponibles</summary>
+<p>Siete ejercicios sobre entradas digitales, botones y condiciones. Dos de las prácticas se documentan con demostraciones equivalentes, sin repetir videos; está pendiente de identificar una grabación para completar las cinco esperadas.</p>
+<div class="av-grid">
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 11</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-11.mp4</code></p>
@@ -933,9 +941,13 @@ void loop()
 <div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-14.mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 14 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-14.mp4' | relative_url }}" type="video/mp4"></video></div>
 <a href="{{ '/assets/videos/arduino/arduino-14.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
-</article></div></details>
+</article>
+</div></details>
 
-<details class="av-group"><summary>Bloque 3 · Servomotores (5 videos)</summary><p>Conexión y pruebas de movimiento de servomotores; la fuente externa quedará documentada cuando se grabe.</p><div class="av-grid"><article class="av-card" data-arduino-video>
+<details class="av-group"><summary>Bloque 3 · Ejercicios 17–22 · 5 videos</summary>
+<p>Seis prácticas sobre servomotores y potenciómetros. Se incluyen las cinco grabaciones realizadas. El ejercicio con fuente de alimentación externa se incorporará cuando se haga.</p>
+<div class="av-grid">
+<article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 15</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-15.mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 15 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-15.mp4' | relative_url }}" type="video/mp4"></video></div>
@@ -964,9 +976,10 @@ void loop()
 <div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-19.mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 19 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-19.mp4' | relative_url }}" type="video/mp4"></video></div>
 <a href="{{ '/assets/videos/arduino/arduino-19.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
-</article></div></details>
+</article>
+</div></details>
 
-<p><em>Nota:</em> los títulos Video 01–19 identifican las grabaciones y no equivalen necesariamente al número del ejercicio. La demostración adicional con <code>if</code> y la de fuente externa no se han inventado ni se incluyen como videos independientes.</p>
+<p><em>Nota:</em> los títulos «Video 01–19» son identificadores de grabación, no números de ejercicio. Las prácticas sin grabación no aparecen como videos inventados ni duplicados.</p>
 </div>
 <script>
 (function(){
