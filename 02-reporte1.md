@@ -830,7 +830,7 @@ void loop()
 # Videos de las prácticas de Arduino
 
 <div id="arduino-videos-fullhd">
-<p>El reporte contiene <strong>23 ejercicios (00–22)</strong> distribuidos en tres bloques. Se contemplan <strong>22 posiciones de evidencia</strong>: diez en 00–09, siete en 10–16 y cinco en 17–21. Los ejercicios 14 y 15 reutilizan demostraciones de condiciones; el 16 es el contador de LEDs y el 22 (fuente externa) sigue sin grabarse. Por ahora hay 21 reproductores vinculados y una posición por identificar para completar la evidencia.</p>
+<p>Esta sección ofrece <strong>21 videos: 19 grabaciones distintas y 2 reutilizadas</strong> para las prácticas con condiciones de los ejercicios 14 y 15. El bloque inicial corresponde a los ejercicios 00–09, el segundo a 10–16 y el tercero a 17–21. El ejercicio 16 es el <strong>contador de LEDs</strong>, no otra condición; el ejercicio 22 (fuente externa) no fue grabado.</p>
 <p>Los reproductores se activan cuando estén subidos los archivos MP4 correspondientes. Los videos se cargan solo al reproducirlos para reducir el tiempo de apertura de la página.</p>
 <style>
 #arduino-videos-fullhd .av-group{border:1px solid #d8e1e7;border-radius:12px;margin:18px 0;overflow:hidden;background:#fff}
@@ -949,10 +949,6 @@ void loop()
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-16.mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Repetición de práctica con condición" hidden><source src="{{ '/assets/videos/arduino/arduino-16.mp4' | relative_url }}" type="video/mp4"></video></div>
 <a href="{{ '/assets/videos/arduino/arduino-16.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 16</a>
-</article>
-<article class="av-card" aria-label="Ejercicio 16, contador de LEDs">
-<div class="av-head"><strong>Ejercicio 16 · Contador de LEDs</strong><small>Video por vincular</small></div>
-<div class="av-stage"><p class="av-pending">Grabación del contador de LEDs pendiente de identificar correctamente. No es una repetición del ejercicio de condiciones.</p></div>
 </article>
 </div></details>
 
