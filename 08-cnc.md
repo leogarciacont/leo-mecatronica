@@ -1,51 +1,218 @@
 ---
 layout: default
-title: "08 · CNC"
-nav_order: 8
+title: "08 · Proyecto CNC"
+nav_order: 9
 permalink: /08-cnc/
 ---
 
-# 08 — CNC: diseño y construcción de la estructura
+# 08 — CNC con lápiz 3D
 
-<div class="cnc-tags"><span>Proyecto de mecatrónica</span><span>Fabricación digital</span><span>En desarrollo</span></div>
+<div class="cnc-tags"><span>Ingeniería en Mecatrónica</span><span>Diseño y fabricación digital</span><span>Proyecto en desarrollo</span></div>
 
 ## Introducción
 
-Este proyecto consiste en el **diseño, la fabricación y el ensamble progresivo de una estructura para una máquina CNC didáctica**. La construcción integra perfiles de aluminio, soportes, rodamientos, elementos de guiado, tornillería y componentes fabricados por impresión 3D.
+Este proyecto consiste en el diseño y la construcción progresiva de una **máquina CNC cartesiana de tres ejes (X, Y y Z)**. La propuesta parte de una estructura de perfiles de aluminio y mecanismos de desplazamiento que permiten controlar la posición de una herramienta.
 
-El propósito es transformar diseños y piezas individuales en un sistema mecánico organizado. El trabajo permite comprobar, en condiciones reales, cómo afectan al montaje la alineación de los perfiles, las medidas, las holguras entre componentes y la posición de los puntos de apoyo. También se contempla la adaptación de un **soporte para una herramienta, como un lápiz 3D**, cuya integración se documentará conforme avance el proyecto.
+La principal modificación respecto de una CNC de dibujo convencional será **adaptar un lápiz 3D** en lugar de un lápiz común. Así, en vez de trazar únicamente sobre una superficie, la herramienta depositará filamento siguiendo una trayectoria programada para formar capas sucesivas.
 
-> **Estado:** prototipo en construcción. Las fotografías corresponden a diferentes momentos del proceso; no constituyen evidencia de una máquina terminada ni de pruebas de mecanizado.
+La arquitectura se toma como referencia del siguiente trabajo:
 
-## Objetivo
+[Referencia CNC — Huber Girón](https://hubergiron.github.io/cnc/)
 
-Diseñar y ensamblar la estructura de una CNC, documentando tanto la fabricación de sus piezas como la integración de los mecanismos que permitirán realizar movimientos controlados.
+<div class="cnc-section-note"><strong>Estado actual:</strong> se dispone de evidencias del diseño de piezas, preparación de perfiles, soportes y montaje de la estructura. La adaptación definitiva del lápiz 3D, la configuración de control y las pruebas completas de impresión se documentarán cuando se realicen.</div>
 
-### Objetivos específicos
+## 1. Arquitectura de la CNC
 
-- Revisar modelos STL y la geometría de piezas mecánicas.
-- Preparar perfiles de aluminio y unirlos para formar el bastidor.
-- Instalar rodamientos, soportes y componentes de transmisión.
-- Integrar un carro móvil mediante ruedas de guiado.
-- Preparar piezas personalizadas mediante impresión 3D.
-- Registrar los ajustes y pruebas de funcionamiento conforme se realicen.
+La máquina está planteada con **tres movimientos lineales independientes**, que después se coordinan mediante instrucciones de control:
 
-## Materiales y componentes
+| Eje | Movimiento | Función |
+|:--|:--|:--|
+| **X** | Horizontal | Desplazar la herramienta lateralmente |
+| **Y** | Hacia adelante y atrás | Recorrer la profundidad del área de trabajo |
+| **Z** | Vertical | Subir o bajar la herramienta respecto de la superficie |
 
-| Elemento | Función |
+Los ejes **X e Y** permitirán seguir el contorno de una figura. El eje **Z** se utilizará para separar la herramienta de la superficie y, en la aplicación propuesta, incrementar la altura entre capas.
+
+<div class="cnc-workflow">
+  <div><strong>Diseño digital</strong><span>Geometría y trayectoria</span></div>
+  <div><strong>Movimiento XYZ</strong><span>Transmisión mecánica</span></div>
+  <div><strong>Lápiz 3D</strong><span>Depósito de filamento</span></div>
+</div>
+
+### Revisión del diseño 3D
+
+El uso de modelos y archivos **STL** ayuda a visualizar soportes, perforaciones, rebajes y zonas de ensamble antes de fabricar una pieza. La siguiente imagen corresponde a la visualización de un componente en un visor 3D; no representa por sí sola una prueba de impresión terminada.
+
+<figure class="cnc-photo">
+<img src="{{ '/assets/img/cnc-01-modelo-stl.jpg' | relative_url }}" alt="Modelo mecánico visualizado en un visor de archivos STL" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-01-modelo-stl.jpg</span></div>
+<figcaption>Vista de un archivo STL en un visor 3D; referencia para revisar la geometría del componente.</figcaption>
+</figure>
+
+## 2. Materiales y componentes
+
+Los materiales previstos para el proyecto se agrupan en tres categorías:
+
+| Categoría | Componentes |
 |:--|:--|
-| Perfiles de aluminio | Estructura principal y travesaños |
-| Escuadras, tornillos y tuercas | Unión y sujeción de perfiles |
-| Rodamientos y soportes metálicos | Apoyo de elementos giratorios |
-| Varilla roscada de avance | Elemento de desplazamiento lineal |
-| Ruedas de guiado | Orientación y apoyo del carro móvil |
-| Motor paso a paso | Accionamiento previsto del mecanismo |
-| Correa dentada y poleas | Transmisión en el conjunto superior |
-| Piezas diseñadas en 3D | Soportes y adaptadores del montaje |
-| Impresora 3D | Fabricación de elementos personalizados |
-| Equipo para cortar perfiles | Preparación de los tramos estructurales |
+| **Electrónica y control** | Arduino UNO, CNC Shield V3, drivers A4988, motores paso a paso NEMA 17, fuente de alimentación y cable USB |
+| **Mecánica** | Perfil de aluminio 2020, banda dentada GT2, poleas, husillo, piñón y cremallera, rodamientos, guías, soportes, tornillos y uniones |
+| **Herramienta y fabricación** | Computadora, lápiz 3D, filamento, modelos STL y componentes impresos en 3D |
 
-*Las medidas exactas, tolerancias, especificaciones del motor y material de impresión se documentarán cuando se verifiquen.*
+Esta lista describe el **sistema planeado**. Las fotografías disponibles documentan algunos de los elementos mecánicos; no se considera comprobada la instalación de todos los componentes electrónicos hasta disponer de evidencia de su montaje.
+
+### Preparación de materiales
+
+Los perfiles deben cortarse y ajustarse antes del ensamble. La precisión de las longitudes y la calidad de las uniones influyen en la alineación del bastidor y en el recorrido de sus carros.
+
+<figure class="cnc-photo">
+<img src="{{ '/assets/img/cnc-02-corte-perfiles.jpg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-02-corte-perfiles.jpg</span></div>
+<figcaption>Preparación de un perfil de aluminio durante la fabricación de la estructura.</figcaption>
+</figure>
+
+### Materiales pendientes de fotografiar
+
+Se añadirán imágenes individuales del Arduino UNO, la CNC Shield V3, los drivers, los motores y el lápiz 3D, cuando estén disponibles.
+
+## 3. Sistema mecánico
+
+Los motores **NEMA 17** generan movimiento rotativo. Para convertirlo en desplazamiento lineal, se emplean transmisiones mecánicas y elementos de guiado. Siguiendo la arquitectura de referencia indicada para el proyecto, se propone:
+
+- **Eje X — banda dentada GT2:** transmite el movimiento hacia el carro y resulta útil para desplazamientos relativamente rápidos.
+- **Eje Y — husillo:** transforma el giro en avance lineal, con una relación de movimiento determinada por el paso del husillo.
+- **Eje Z — piñón y cremallera:** se plantea para subir y bajar la herramienta.
+
+Es importante distinguir ambos conceptos: **las guías** restringen la trayectoria y dan soporte; **las transmisiones** producen el avance. La correspondencia exacta de cada mecanismo con su eje se verificará durante el armado completo.
+
+### Base y estructura de aluminio
+
+La estructura utiliza perfiles de aluminio, con un diseño modular que facilita desmontar componentes y corregir su posición. La base debe mantener la geometría del conjunto para evitar esfuerzos indebidos sobre los carros y mecanismos de avance.
+
+<figure class="cnc-photo">
+<img src="{{ '/assets/img/cnc-03-estructura-base.jpg' | relative_url }}" alt="Base de perfiles de aluminio en montaje con varilla roscada y soportes" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-03-estructura-base.jpg</span></div>
+<figcaption>Vista del bastidor y de la disposición inicial del elemento de avance.</figcaption>
+</figure>
+
+### Soportes y rodamientos
+
+Los rodamientos y soportes fijan la posición de las piezas giratorias. Su alineación es importante para evitar rozamientos y pérdidas de movimiento durante las pruebas.
+
+<figure class="cnc-photo wide">
+<img src="{{ '/assets/img/cnc-04-rodamientos-soportes.jpg' | relative_url }}" alt="Detalle de rodamiento central y bloques de aluminio atornillados a un perfil" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-04-rodamientos-soportes.jpg</span></div>
+<figcaption>Conjunto de sujeción y apoyo mecánico instalado sobre un perfil estructural.</figcaption>
+</figure>
+
+### Carro móvil y ruedas
+
+El conjunto de ruedas permite guiar el carro sobre un perfil. Se deberán comprobar la separación, el contacto y la holgura de los componentes para que el desplazamiento sea uniforme.
+
+<figure class="cnc-photo">
+<img src="{{ '/assets/img/cnc-05-carro-ruedas.jpg' | relative_url }}" alt="Primer plano del carro con tres ruedas de guiado y soporte claro" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-05-carro-ruedas.jpg</span></div>
+<figcaption>Detalle del sistema de ruedas y de la pieza de soporte del carro móvil.</figcaption>
+</figure>
+
+## 4. Diseño y fabricación de piezas en 3D
+
+Para integrar los mecanismos se necesitan soportes y adaptadores diseñados según el espacio y las perforaciones disponibles. La impresión 3D permite fabricar estas piezas y modificar su geometría si el primer ajuste no resulta adecuado.
+
+La imagen muestra la preparación de un archivo en una impresora **Creality**. Documenta el proceso de fabricación digital, no necesariamente la finalización exitosa de esa impresión.
+
+<figure class="cnc-photo">
+<img src="{{ '/assets/img/cnc-06-impresion-3d.jpg' | relative_url }}" alt="Pantalla de impresora Creality con archivo de base y ruedas cargado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-06-impresion-3d.jpg</span></div>
+<figcaption>Archivo de una pieza mecánica preparado en la impresora 3D.</figcaption>
+</figure>
+
+## 5. Adaptación del lápiz 3D
+
+La modificación central del proyecto consiste en **sustituir el lápiz convencional por un lápiz 3D sujeto al eje Z**. El soporte deberá mantener la herramienta estable y permitir que la punta alcance la superficie de trabajo sin interferir con los demás componentes.
+
+A diferencia de un lápiz ordinario, el lápiz 3D **deposita filamento**. Por ello será necesario relacionar la velocidad de avance de X e Y con la velocidad de salida del material, la altura de la punta y el tiempo de enfriamiento.
+
+Como punto de partida, se propone una **altura de capa de aproximadamente 1 mm**. Al terminar la trayectoria de una capa, el eje Z subiría esa distancia antes de comenzar la siguiente. Este valor es una **meta inicial de prueba**, no un parámetro validado: puede necesitar ajustes según el lápiz, el tipo de filamento y el diámetro del material depositado.
+
+### Ensamble de la estructura superior
+
+La siguiente imagen presenta el estado de uno de los montajes realizados: perfiles verticales, travesaño, ruedas de guiado y un motor paso a paso. La integración definitiva del lápiz 3D y la conexión del sistema de control permanecen por documentar.
+
+<figure class="cnc-photo">
+<img src="{{ '/assets/img/cnc-07-ensamble-actual.jpg' | relative_url }}" alt="Estructura CNC con motor paso a paso y carro superior de ruedas" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-07-ensamble-actual.jpg</span></div>
+<figcaption>Vista del ensamble mecánico en una de sus etapas más avanzadas.</figcaption>
+</figure>
+
+## 6. Hardware y conexiones
+
+Para controlar los tres ejes se plantea utilizar un **Arduino UNO**, una **CNC Shield V3**, **drivers A4988** y motores **NEMA 17**.
+
+- **Arduino UNO:** ejecutará el firmware que interpreta las órdenes de movimiento.
+- **CNC Shield V3:** permitirá instalar los drivers y conectar los motores de los ejes X, Y y Z.
+- **Drivers A4988:** controlarán las señales de paso y dirección, además de permitir seleccionar microstepping.
+- **Motores NEMA 17:** producirán el giro de los mecanismos de transmisión.
+- **Fuente externa:** alimentará los motores; el cable USB se utilizará para programar y establecer comunicación con la computadora.
+
+Antes de energizar el equipo se deberá comprobar el cableado, ajustar la limitación de corriente de los A4988 conforme al motor utilizado y verificar la alimentación adecuada de los distintos componentes.
+
+## 7. Software
+
+El sistema de control se desarrollará mediante **Arduino IDE, GRBL 1.1 y OpenBuilds CONTROL**.
+
+### 7.1 Arduino IDE
+
+Arduino IDE sirve para cargar el firmware en el Arduino UNO. El procedimiento previsto es:
+
+1. Conectar el Arduino a la computadora con el cable USB.
+2. Seleccionar la placa **Arduino UNO** y el puerto correspondiente.
+3. Instalar GRBL en la versión que se utilizará.
+4. Abrir el ejemplo de carga, normalmente **Archivo → Ejemplos → grbl → GrblUpload**, y cargarlo en la placa.
+
+Este procedimiento se completará y documentará cuando se verifique la comunicación real con la CNC.
+
+### 7.2 GRBL 1.1
+
+**GRBL** es el firmware que recibe comandos **G-code** y genera las señales necesarias para accionar los motores paso a paso.
+
+Entre los parámetros que será necesario configurar están los **pasos por milímetro**, la velocidad máxima y la aceleración de cada eje. Estos valores dependen del motor, el microstepping y las dimensiones de las transmisiones; no se deben copiar sin comprobarlos en el prototipo.
+
+### 7.3 OpenBuilds CONTROL
+
+**OpenBuilds CONTROL** permitirá comunicarse con la máquina para:
+
+- Establecer conexión con el Arduino y GRBL.
+- Mover manualmente los ejes X, Y y Z.
+- Comprobar el sentido y el recorrido de los motores.
+- Ajustar parámetros de funcionamiento.
+- Cargar y ejecutar archivos G-code con las trayectorias previstas.
+
+Antes de ejecutar una figura completa se harán desplazamientos cortos de prueba, con la herramienta retirada o asegurada, para verificar que los movimientos sean correctos.
+
+## 8. Pruebas y resultados pendientes
+
+Las fotografías muestran avances concretos en la **fabricación y el ensamble mecánico**, pero no bastan para afirmar que el control automático o la impresión multicapa ya se hayan completado.
+
+Los siguientes pasos serán:
+
+1. Verificar el alineamiento de perfiles, guías y soportes.
+2. Revisar el movimiento de los carros y la transmisión de cada eje.
+3. Conectar y probar los motores con la CNC Shield y los drivers.
+4. Configurar GRBL y validar desplazamientos conocidos.
+5. Instalar el lápiz 3D, ajustar la altura de la punta y realizar trayectorias simples.
+6. Evaluar el depósito de filamento y ajustar la separación entre capas.
+7. Registrar resultados y agregar fotografías de las pruebas.
+
+## Conclusión provisional
+
+La construcción de esta CNC permite relacionar **diseño mecánico, fabricación digital, electrónica de control y programación** en un mismo proyecto. Los avances actuales muestran el paso de los modelos y los materiales a una estructura física con soportes, ruedas, transmisión y elementos impresos en 3D.
+
+El siguiente objetivo será integrar el control de los tres ejes y adaptar el lápiz 3D para formar figuras mediante trayectorias y capas de filamento. Los resultados de funcionamiento se añadirán una vez que se hayan probado.
+
+**Autor:** Leonardo García Contreras  
+**Área:** Ingeniería en Mecatrónica · diseño mecánico · electrónica · impresión 3D  
+**Estado:** proyecto en desarrollo.
 
 <style>
 .cnc-tags{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0 24px}
@@ -60,119 +227,11 @@ Diseñar y ensamblar la estructura de una CNC, documentando tanto la fabricació
 .cnc-photo .placeholder span{font:12px monospace;overflow-wrap:anywhere}
 .cnc-next{background:#f4f8fa;border-left:3px solid #7898a8;padding:15px 18px;border-radius:6px;margin:18px 0}
 @media(max-width:650px){.cnc-photo img{max-height:none}.cnc-tags span{font-size:.75rem}}
+
+.cnc-section-note{padding:15px 17px;border-left:3px solid #7e9ba7;background:#f3f8fa;border-radius:6px;margin:18px 0}
+.cnc-steps{counter-reset:cnc-step}
+.cnc-workflow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:10px;margin:15px 0 24px}
+.cnc-workflow div{padding:13px 15px;border:1px solid #cbd9df;border-radius:8px;background:#f4f8fa}
+.cnc-workflow strong{display:block;color:#354d5a;margin-bottom:4px}
+.cnc-workflow span{font-size:.85rem;color:#55656f}
 </style>
-
-# Proceso de fabricación y montaje
-
-## 1. Diseño digital y revisión del archivo STL
-
-La primera parte del proceso consiste en revisar la geometría de las piezas antes de incorporarlas al prototipo. Los modelos **STL** permiten inspeccionar visualmente superficies, perforaciones y rebajes, y sirven de referencia para comprender cómo una pieza podría ensamblarse con otras.
-
-La captura muestra un modelo mecánico abierto en un visor web tridimensional. Esta evidencia corresponde a la revisión digital: visualizar una pieza no significa necesariamente que ya haya sido impresa o instalada.
-
-<figure class="cnc-photo">
-<img src="{{ '/assets/img/cnc-01-modelo-stl.jpg' | relative_url }}" alt="Modelo mecánico visualizado en un visor de archivos STL" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-01-modelo-stl.jpg</span></div>
-<figcaption>Vista de un archivo STL en un visor 3D; referencia para revisar la geometría del componente.</figcaption>
-</figure>
-
-## 2. Corte y preparación de los perfiles de aluminio
-
-Los perfiles de aluminio constituyen el esqueleto de la máquina. Antes del ensamble se preparan los tramos que formarán la base, las columnas y los travesaños. Su longitud y la calidad de los extremos influyen en la facilidad de montaje y en la alineación final de la estructura.
-
-En la fotografía se observa la operación de **corte de un perfil metálico en el taller**. Este paso es parte de la preparación de materiales previa a la unión mediante escuadras y tornillería.
-
-<figure class="cnc-photo">
-<img src="{{ '/assets/img/cnc-02-corte-perfiles.jpg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-02-corte-perfiles.jpg</span></div>
-<figcaption>Preparación de un perfil de aluminio durante la fabricación de la estructura.</figcaption>
-</figure>
-
-## 3. Construcción de la base
-
-Una vez preparados los perfiles, comienza el armado del **bastidor principal**. Las uniones atornilladas permiten colocar las piezas en posición y ajustar su alineación antes de apretar definitivamente. El bastidor funciona como referencia para los componentes móviles.
-
-La fotografía muestra la base en proceso de ensamble. Se aprecia una **varilla roscada de avance** con elementos de apoyo, que formará parte del mecanismo de desplazamiento. Es importante evitar que el eje trabaje desalineado respecto de la trayectoria prevista.
-
-<figure class="cnc-photo">
-<img src="{{ '/assets/img/cnc-03-estructura-base.jpg' | relative_url }}" alt="Base de perfiles de aluminio en montaje con varilla roscada y soportes" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-03-estructura-base.jpg</span></div>
-<figcaption>Vista del bastidor y de la disposición inicial del elemento de avance.</figcaption>
-</figure>
-
-## 4. Soportes mecánicos y rodamientos
-
-Los soportes determinan la posición de los elementos que deben girar o mantenerse fijos en la máquina. En el detalle fotografiado se identifican bloques metálicos de sujeción, varios pernos con tuercas y un **rodamiento central montado en su soporte**.
-
-Su colocación requiere atención a la rigidez de la unión y a la alineación con el eje correspondiente. Si un apoyo queda fuera de posición puede producir rozamiento o dificultar el recorrido, aspectos que deben comprobarse durante las pruebas.
-
-<figure class="cnc-photo wide">
-<img src="{{ '/assets/img/cnc-04-rodamientos-soportes.jpg' | relative_url }}" alt="Detalle de rodamiento central y bloques de aluminio atornillados a un perfil" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-04-rodamientos-soportes.jpg</span></div>
-<figcaption>Conjunto de sujeción y apoyo mecánico instalado sobre un perfil estructural.</figcaption>
-</figure>
-
-## 5. Diseño del carro y sistema de ruedas
-
-El movimiento del carro depende tanto del accionamiento como de su correcto guiado. En el prototipo se observa una disposición de **tres ruedas alrededor de un perfil horizontal**, fijadas a una pieza de soporte que forma parte del conjunto móvil.
-
-Esta configuración permite mantener la relación entre el carro y la guía. Durante el ajuste será necesario comprobar el contacto de las ruedas, el juego lateral y la suavidad de movimiento sin forzar los componentes.
-
-<figure class="cnc-photo">
-<img src="{{ '/assets/img/cnc-05-carro-ruedas.jpg' | relative_url }}" alt="Primer plano del carro con tres ruedas de guiado y soporte claro" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-05-carro-ruedas.jpg</span></div>
-<figcaption>Detalle del sistema de ruedas y de la pieza de soporte del carro móvil.</figcaption>
-</figure>
-
-## 6. Preparación de piezas para impresión 3D
-
-Algunas piezas requieren una geometría adaptada a la estructura y a la posición de la tornillería. La impresión 3D permite fabricar soportes, placas y adaptadores a partir de archivos digitales, además de introducir correcciones cuando el ajuste físico lo exige.
-
-La pantalla de la impresora **Creality** muestra un archivo cuyo nombre comienza con `01_BASE_COMPLETA_RUEDAS`. La evidencia registra la preparación o inicio de impresión; no se interpreta como una confirmación de que esa pieza se haya fabricado completamente.
-
-<figure class="cnc-photo">
-<img src="{{ '/assets/img/cnc-06-impresion-3d.jpg' | relative_url }}" alt="Pantalla de impresora Creality con archivo de base y ruedas cargado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-06-impresion-3d.jpg</span></div>
-<figcaption>Archivo de una pieza mecánica preparado en la impresora 3D.</figcaption>
-</figure>
-
-## 7. Integración del montaje superior
-
-La fotografía de conjunto permite apreciar un avance importante: la estructura incorpora **perfiles verticales, un travesaño, un motor paso a paso, ruedas de guiado y componentes de transmisión**. También se distingue una pieza clara en el área central del carro, destinada a la sujeción o adaptación del mecanismo.
-
-En esta etapa se relacionan elementos trabajados por separado: el bastidor aporta rigidez, el carro define la trayectoria y el accionamiento permitirá moverlo una vez integrado y probado el control correspondiente.
-
-<figure class="cnc-photo">
-<img src="{{ '/assets/img/cnc-07-ensamble-actual.jpg' | relative_url }}" alt="Estructura CNC con motor paso a paso y carro superior de ruedas" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-07-ensamble-actual.jpg</span></div>
-<figcaption>Vista del ensamble mecánico en una de sus etapas más avanzadas.</figcaption>
-</figure>
-
-# Resultados parciales
-
-Las imágenes documentan el avance desde un archivo digital hasta la integración de un conjunto mecánico real. Se identifican la preparación de perfiles, el bastidor, los soportes, la varilla de avance, el carro de ruedas, la preparación de piezas para impresión y la instalación de un motor.
-
-El aprendizaje central del proceso consiste en **relacionar el diseño con los ajustes físicos**: una perforación, una distancia entre apoyos o una pequeña desalineación pueden obligar a modificar una pieza o revisar el procedimiento de ensamble.
-
-## Verificaciones y trabajos pendientes de documentar
-
-- **Alineación:** revisar el paralelismo entre guías y la posición de los soportes.
-- **Desplazamiento:** comprobar que el carro avance sin atorarse ni presentar holgura excesiva.
-- **Transmisión:** verificar acoplamientos, tensión de la correa y comportamiento del accionamiento.
-- **Piezas impresas:** revisar tolerancias y corregir los modelos que lo requieran.
-- **Herramienta:** documentar la adaptación del soporte para el lápiz 3D u otra herramienta.
-- **Control y pruebas:** añadir evidencia de conexiones, movimientos y repetibilidad cuando esté disponible.
-
-## Próximas actualizaciones
-
-<div class="cnc-next"><strong>Esta documentación seguirá creciendo.</strong> Se agregarán nuevas fotografías de las piezas impresas, los ajustes del carro, el montaje de la herramienta y las pruebas de funcionamiento. Los resultados definitivos se registrarán únicamente cuando estén comprobados.</div>
-
-## Conclusión provisional
-
-La construcción de la CNC integra diseño tridimensional, preparación de materiales, elementos mecánicos e impresión 3D. Las fotografías permiten seguir una secuencia de trabajo y entender cómo se construye un sistema de movimiento a partir de componentes individuales.
-
-Aunque la máquina aún se documenta como proyecto en desarrollo, el ensamble de su estructura constituye una base para continuar con el ajuste, el control y las pruebas posteriores.
-
-**Autor:** Leonardo García Contreras  
-**Área:** Mecatrónica · fabricación digital · diseño mecánico · impresión 3D  
-**Estado:** proyecto en desarrollo.
