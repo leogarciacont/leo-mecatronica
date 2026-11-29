@@ -830,7 +830,7 @@ void loop()
 # Videos de las prácticas de Arduino
 
 <div id="arduino-videos-fullhd">
-<p>Esta sección ofrece <strong>21 videos: 19 grabaciones distintas y 2 reutilizadas</strong> para las prácticas con condiciones de los ejercicios 14 y 15. El bloque inicial corresponde a los ejercicios 00–09, el segundo a 10–16 y el tercero a 17–21. El ejercicio 16 es el <strong>contador de LEDs</strong>, no otra condición; el ejercicio 22 (fuente externa) no fue grabado.</p>
+<p>La selección contiene <strong>21 videos MP4: 19 grabaciones distintas y únicamente 2 reutilizadas</strong>, para los ejercicios 14 y 15. Se organiza en 10 videos del bloque inicial (00–09), 6 videos disponibles del bloque de entradas y condiciones (10–16) y 5 videos de servomotores (17–21). <strong>El ejercicio 16 es el contador de LEDs y su video 16 es un archivo diferente, no una tercera repetición</strong>. Queda pendiente comprobar la asociación exacta de una grabación del bloque 10–16; el ejercicio 22 de fuente externa no se grabó.</p>
 <p>Los reproductores se activan cuando estén subidos los archivos MP4 correspondientes. Los videos se cargan solo al reproducirlos para reducir el tiempo de apertura de la página.</p>
 <style>
 #arduino-videos-fullhd .av-group{border:1px solid #d8e1e7;border-radius:12px;margin:18px 0;overflow:hidden;background:#fff}
@@ -913,7 +913,7 @@ void loop()
 </article>
 </div></details>
 
-<details class="av-group"><summary>Bloque 2 · Entradas digitales, condiciones y contador de LEDs (ejercicios 10–16)</summary><p>Ejercicios 10, 11, 12 y 13: entradas digitales; 14 y 15: condiciones con videos reutilizados; 16: contador de LEDs. Se reservó un espacio para vincular correctamente el video del contador sin añadir una tercera copia de las condiciones.</p><div class="av-grid">
+<details class="av-group"><summary>Bloque 2 · Entradas digitales y condiciones (ejercicios 10–16) · 6 videos</summary><p>Ejercicios 10, 11, 12 y 13: entradas digitales; 14 y 15: condiciones con videos reutilizados; 16: contador de LEDs. Se reservó un espacio para vincular correctamente el video del contador sin añadir una tercera copia de las condiciones.</p><div class="av-grid">
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 11</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-11.mp4</code></p>
@@ -933,55 +933,55 @@ void loop()
 <a href="{{ '/assets/videos/arduino/arduino-13.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 13</a>
 </article>
 <article class="av-card" data-arduino-video>
-<div class="av-head"><strong>Video 14</strong><small>1080p · H.264</small></div>
+<div class="av-head"><strong>Ejercicio 14 · condición (video reutilizado)</strong><small>Repetición · 1080p</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-14.mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 14 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-14.mp4' | relative_url }}" type="video/mp4"></video></div>
 <a href="{{ '/assets/videos/arduino/arduino-14.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 14</a>
 </article>
 <article class="av-card" data-arduino-video>
-<div class="av-head"><strong>Ejercicio 14 · condición (video reutilizado)</strong><small>Repetición · H.264</small></div>
+<div class="av-head"><strong>Ejercicio 15 · condición (video reutilizado)</strong><small>Repetición · 1080p</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-15.mp4</code></p>
-<video controls playsinline preload="none" class="" aria-label="Repetición de práctica con condición" hidden><source src="{{ '/assets/videos/arduino/arduino-15.mp4' | relative_url }}" type="video/mp4"></video></div>
+<video controls playsinline preload="none" class="" aria-label="Video 15 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-15.mp4' | relative_url }}" type="video/mp4"></video></div>
 <a href="{{ '/assets/videos/arduino/arduino-15.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 15</a>
 </article>
 <article class="av-card" data-arduino-video>
-<div class="av-head"><strong>Ejercicio 15 · condición (video reutilizado)</strong><small>Repetición · H.264</small></div>
+<div class="av-head"><strong>Ejercicio 16 · contador de LEDs (verificar grabación)</strong><small>Video original · 1080p</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-16.mp4</code></p>
-<video controls playsinline preload="none" class="" aria-label="Repetición de práctica con condición" hidden><source src="{{ '/assets/videos/arduino/arduino-16.mp4' | relative_url }}" type="video/mp4"></video></div>
+<video controls playsinline preload="none" class="" aria-label="Video 16 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-16.mp4' | relative_url }}" type="video/mp4"></video></div>
 <a href="{{ '/assets/videos/arduino/arduino-16.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 16</a>
 </article>
 </div></details>
 
-<details class="av-group"><summary>Bloque 3 · Ejercicios 17–22 · 5 videos grabados</summary><p>Cinco grabaciones de servomotores y potenciómetros. La práctica con fuente externa no fue grabada y se agregará posteriormente.</p><div class="av-grid">
+<details class="av-group"><summary>Bloque 3 · Ejercicios 17–21 · 5 videos grabados</summary><p>Cinco grabaciones de servomotores y potenciómetros. La práctica con fuente externa no fue grabada y se agregará posteriormente.</p><div class="av-grid">
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Ejercicio 17 · Inicio Servo</strong><small>1080p · H.264</small></div>
-<div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-18.mp4</code></p>
-<video controls playsinline preload="none" class="" aria-label="Ejercicio 17, inicio de servomotor, archivo Arduino 18" hidden><source src="{{ '/assets/videos/arduino/arduino-18.mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-18.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 18</a>
+<div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-17.mp4</code></p>
+<video controls playsinline preload="none" class="" aria-label="Video 17 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-17.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-17.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 18</a>
 </article>
 <article class="av-card" data-arduino-video>
-<div class="av-head"><strong>Video 19</strong><small>1080p · H.264</small></div>
+<div class="av-head"><strong>Ejercicio 18 · Posiciones Servo</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-18.mp4</code></p>
+<video controls playsinline preload="none" class="" aria-label="Video 18 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-18.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-18.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 19</a>
+</article>
+<article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Ejercicio 19 · Un servo con potenciómetro</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-19.mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 19 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-19.mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-19.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 19</a>
+<a href="{{ '/assets/videos/arduino/arduino-19.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 20</a>
 </article>
 <article class="av-card" data-arduino-video>
-<div class="av-head"><strong>Video 20</strong><small>1080p · H.264</small></div>
+<div class="av-head"><strong>Ejercicio 20 · Dos servos y un potenciómetro</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-20.mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 20 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-20.mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-20.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 20</a>
+<a href="{{ '/assets/videos/arduino/arduino-20.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 21</a>
 </article>
 <article class="av-card" data-arduino-video>
-<div class="av-head"><strong>Video 21</strong><small>1080p · H.264</small></div>
+<div class="av-head"><strong>Ejercicio 21 · Dos servos y dos potenciómetros</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-21.mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 21 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-21.mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-21.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 21</a>
-</article>
-<article class="av-card" data-arduino-video>
-<div class="av-head"><strong>Video 22</strong><small>1080p · H.264</small></div>
-<div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-22.mp4</code></p>
-<video controls playsinline preload="none" class="" aria-label="Video 22 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-22.mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-22.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 22</a>
+<a href="{{ '/assets/videos/arduino/arduino-21.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 22</a>
 </article>
 </div></details>
 
