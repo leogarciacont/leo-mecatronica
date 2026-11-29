@@ -826,6 +826,159 @@ void loop()
 }
 ```
 
+
+# Videos de las prácticas de Arduino
+
+<div id="arduino-videos-fullhd">
+<p>Se reúnen aquí <strong>19 videos distintos</strong> de las prácticas, organizados por el tipo de componentes y ejercicios que aparecen en las grabaciones. Los videos conservan su orientación y resolución Full HD; se cargan al reproducirlos para no hacer lenta la página.</p>
+<style>
+#arduino-videos-fullhd .av-group{border:1px solid #d8e1e7;border-radius:12px;margin:18px 0;overflow:hidden;background:#fff}
+#arduino-videos-fullhd .av-group summary{padding:16px;font-weight:700;background:#f1f6f8;cursor:pointer}
+#arduino-videos-fullhd .av-group>p{margin:15px 18px;color:#52636b}
+#arduino-videos-fullhd .av-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;padding:12px 16px 18px}
+#arduino-videos-fullhd .av-card{border:1px solid #dae1e7;border-radius:11px;overflow:hidden;background:white}
+#arduino-videos-fullhd .av-head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px;color:#233d4b}
+#arduino-videos-fullhd .av-head small{font-size:.75rem;color:#6b7680}
+#arduino-videos-fullhd .av-stage{display:flex;align-items:center;justify-content:center;min-height:180px;background:#101820}
+#arduino-videos-fullhd .av-stage video{width:100%;height:auto;aspect-ratio:16/9;max-height:390px;object-fit:contain;background:#101820}
+#arduino-videos-fullhd .av-stage video.portrait{aspect-ratio:9/16;max-width:240px}
+#arduino-videos-fullhd .av-stage video[hidden],#arduino-videos-fullhd .av-stage .av-pending[hidden]{display:none}
+#arduino-videos-fullhd .av-pending{padding:24px 16px;text-align:center;font-size:.85rem;color:#d0dce5}
+#arduino-videos-fullhd .av-pending code{color:#e6f0f5;background:transparent}
+#arduino-videos-fullhd .av-card>a{display:block;padding:10px 12px;font-size:.82rem;color:#17648d}
+@media(max-width:650px){#arduino-videos-fullhd .av-grid{grid-template-columns:1fr}}
+</style>
+
+<details class="av-group" open><summary>Bloque 1 · Primeras prácticas y salidas digitales (9 videos)</summary><p>Primeros programas y demostraciones con Arduino, señales digitales y LEDs.</p><div class="av-grid"><article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 01</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-01.mp4</code></p>
+<video controls playsinline preload="none" class="" aria-label="Video 01 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-01.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-01.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article>
+<article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 02</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-02.mp4</code></p>
+<video controls playsinline preload="none" class="" aria-label="Video 02 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-02.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-02.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article>
+<article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 03</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-03.mp4</code></p>
+<video controls playsinline preload="none" class="" aria-label="Video 03 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-03.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-03.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article>
+<article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 04</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-04.mp4</code></p>
+<video controls playsinline preload="none" class="" aria-label="Video 04 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-04.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-04.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article>
+<article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 05</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-05.mp4</code></p>
+<video controls playsinline preload="none" class="portrait" aria-label="Video 05 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-05.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-05.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article>
+<article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 06</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-06.mp4</code></p>
+<video controls playsinline preload="none" class="portrait" aria-label="Video 06 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-06.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-06.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article>
+<article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 07</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-07.mp4</code></p>
+<video controls playsinline preload="none" class="portrait" aria-label="Video 07 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-07.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-07.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article>
+<article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 08</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-08.mp4</code></p>
+<video controls playsinline preload="none" class="portrait" aria-label="Video 08 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-08.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-08.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article>
+<article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 09</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-09.mp4</code></p>
+<video controls playsinline preload="none" class="" aria-label="Video 09 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-09.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-09.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article></div></details>
+
+<details class="av-group"><summary>Bloque 2 · Botones y entradas digitales (5 videos)</summary><p>Montajes y pruebas con protoboard, pulsadores y lectura de entradas.</p><div class="av-grid"><article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 10</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-10.mp4</code></p>
+<video controls playsinline preload="none" class="" aria-label="Video 10 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-10.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-10.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article>
+<article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 11</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-11.mp4</code></p>
+<video controls playsinline preload="none" class="" aria-label="Video 11 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-11.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-11.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article>
+<article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 12</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-12.mp4</code></p>
+<video controls playsinline preload="none" class="" aria-label="Video 12 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-12.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-12.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article>
+<article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 13</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-13.mp4</code></p>
+<video controls playsinline preload="none" class="" aria-label="Video 13 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-13.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-13.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article>
+<article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 14</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-14.mp4</code></p>
+<video controls playsinline preload="none" class="" aria-label="Video 14 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-14.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-14.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article></div></details>
+
+<details class="av-group"><summary>Bloque 3 · Servomotores (5 videos)</summary><p>Conexión y pruebas de movimiento de servomotores; la fuente externa quedará documentada cuando se grabe.</p><div class="av-grid"><article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 15</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-15.mp4</code></p>
+<video controls playsinline preload="none" class="" aria-label="Video 15 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-15.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-15.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article>
+<article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 16</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-16.mp4</code></p>
+<video controls playsinline preload="none" class="" aria-label="Video 16 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-16.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-16.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article>
+<article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 17</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-17.mp4</code></p>
+<video controls playsinline preload="none" class="" aria-label="Video 17 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-17.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-17.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article>
+<article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 18</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-18.mp4</code></p>
+<video controls playsinline preload="none" class="" aria-label="Video 18 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-18.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-18.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article>
+<article class="av-card" data-arduino-video>
+<div class="av-head"><strong>Video 19</strong><small>1080p · H.264</small></div>
+<div class="av-stage"><p class="av-pending">Video pendiente de subir: <code>arduino-19.mp4</code></p>
+<video controls playsinline preload="none" class="" aria-label="Video 19 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-19.mp4' | relative_url }}" type="video/mp4"></video></div>
+<a href="{{ '/assets/videos/arduino/arduino-19.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir archivo del video</a>
+</article></div></details>
+
+<p><em>Nota:</em> los títulos Video 01–19 identifican las grabaciones y no equivalen necesariamente al número del ejercicio. La demostración adicional con <code>if</code> y la de fuente externa no se han inventado ni se incluyen como videos independientes.</p>
+</div>
+<script>
+(function(){
+  document.querySelectorAll('#arduino-videos-fullhd [data-arduino-video]').forEach(function(card){
+    var video=card.querySelector('video'), note=card.querySelector('.av-pending'), src=video.querySelector('source').src;
+    fetch(src,{method:'HEAD'}).then(function(res){
+      if(res.ok){video.hidden=false;note.hidden=true}
+    }).catch(function(){});
+  });
+})();
+</script>
+
 ## Concluisón
 
 A lo largo de estas prácticas se trabajó de forma progresiva con las funciones principales del Arduino UNO. Primero se utilizaron salidas digitales para controlar LEDs y un display de 7 segmentos; después se incorporaron botones como entradas y condiciones lógicas para tomar decisiones dentro del programa. Finalmente se trabajó con servomotores, potenciómetros y alimentación externa.
