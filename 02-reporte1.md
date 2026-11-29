@@ -827,11 +827,10 @@ void loop()
 ```
 
 
-# Videos de las prácticas de Arduino
+# Evidencias en video
 
 <div id="arduino-videos-fullhd">
-<p>La selección contiene <strong>21 videos MP4: 19 grabaciones distintas y únicamente 2 reutilizadas</strong>, para los ejercicios 14 y 15. Se organiza en 10 videos del bloque inicial (00–09), 6 videos disponibles del bloque de entradas y condiciones (10–16) y 5 videos de servomotores (17–21). <strong>El ejercicio 16 es el contador de LEDs y su video 16 es un archivo diferente, no una tercera repetición</strong>. Queda pendiente comprobar la asociación exacta de una grabación del bloque 10–16; el ejercicio 22 de fuente externa no se grabó.</p>
-<p>Los reproductores se activan cuando estén subidos los archivos MP4 correspondientes. Los videos se cargan solo al reproducirlos para reducir el tiempo de apertura de la página.</p>
+<p>Las grabaciones de las prácticas están organizadas en tres bloques: primeros circuitos, entradas digitales y condiciones, y servomotores. Selecciona un video para reproducirlo.</p>
 <style>
 #arduino-videos-fullhd .av-group{border:1px solid #d8e1e7;border-radius:12px;margin:18px 0;overflow:hidden;background:#fff}
 #arduino-videos-fullhd .av-group summary{padding:16px;font-weight:700;background:#f1f6f8;cursor:pointer}
@@ -846,7 +845,7 @@ void loop()
 #arduino-videos-fullhd .av-stage video[hidden],#arduino-videos-fullhd .av-stage .av-pending[hidden]{display:none}
 #arduino-videos-fullhd .av-pending{padding:24px 16px;text-align:center;font-size:.85rem;color:#d0dce5}
 #arduino-videos-fullhd .av-pending code{color:#e6f0f5;background:transparent}
-#arduino-videos-fullhd .av-card>a{display:block;padding:10px 12px;font-size:.82rem;color:#17648d}
+
 @media(max-width:650px){#arduino-videos-fullhd .av-grid{grid-template-columns:1fr}}
 </style>
 
@@ -855,61 +854,51 @@ void loop()
 <div class="av-head"><strong>Video 01</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-01.mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 01 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-01.mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-01.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 01</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 02</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-02.mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 02 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-02.mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-02.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 02</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 03</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-03.mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 03 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-03.mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-03.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 03</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 04</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-04(1).mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 04 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-04(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-04(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 04</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Ejercicio 08 · Display de 7 segmentos</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-05(1).mp4</code></p>
 <video controls playsinline preload="none" class="portrait" aria-label="Video 05 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-05(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-05(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 05</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 06</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-06(1).mp4</code></p>
 <video controls playsinline preload="none" class="portrait" aria-label="Video 06 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-06(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-06(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 06</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 07</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-07(1).mp4</code></p>
 <video controls playsinline preload="none" class="portrait" aria-label="Video 07 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-07(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-07(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 07</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 08</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-08(1).mp4</code></p>
 <video controls playsinline preload="none" class="portrait" aria-label="Video 08 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-08(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-08(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 08</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 09</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-09(1).mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 09 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-09(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-09(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 09</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 10</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-10(1).mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 10 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-10(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-10(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 10</a>
 </article>
 </div></details>
 
@@ -918,37 +907,31 @@ void loop()
 <div class="av-head"><strong>Video 11</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-11(1).mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 11 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-11(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-11(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 11</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 12</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-12(1).mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 12 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-12(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-12(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 12</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 13</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-13(1).mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 13 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-13(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-13(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 13</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Ejercicio 14 · condición (video reutilizado)</strong><small>Repetición · 1080p</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-14(1).mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 14 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-14(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-14(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 14</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Ejercicio 15 · condición (video reutilizado)</strong><small>Repetición · 1080p</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-15(1).mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 15 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-15(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-15(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 15</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Ejercicio 16 · contador de LEDs (verificar grabación)</strong><small>Video original · 1080p</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-16(1).mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 16 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-16(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-16(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 16</a>
 </article>
 </div></details>
 
@@ -957,35 +940,30 @@ void loop()
 <div class="av-head"><strong>Ejercicio 17 · Inicio Servo</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-17(1).mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 17 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-17(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-17(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 18</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Ejercicio 18 · Posiciones Servo</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-18(1).mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 18 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-18(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-18(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 19</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Ejercicio 19 · Un servo con potenciómetro</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-19(1).mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 19 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-19(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-19(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 20</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Ejercicio 20 · Dos servos y un potenciómetro</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-20(1).mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 20 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-20(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-20(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 21</a>
 </article>
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Ejercicio 21 · Dos servos y dos potenciómetros</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-21(1).mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Video 21 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-21(1).mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-21(1).mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 22</a>
 </article>
 </div></details>
 
-<p><em>Importante:</em> los números de video son identificadores de archivo y no prueban por sí solos una correspondencia uno a uno con las prácticas. Se conservaron las grabaciones originales; las repeticiones se indican expresamente.</p>
+
 </div>
 <script>
 (function(){
