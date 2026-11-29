@@ -1,6 +1,6 @@
 ---
 layout: default
-title: reporte 1.
+title: "04 · Reporte Arduino"
 nav_order: 4
 ---
 # Reporte 1
