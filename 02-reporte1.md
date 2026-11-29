@@ -989,11 +989,38 @@ void loop()
 </div>
 <script>
 (function(){
+  var rawBase='https://raw.githubusercontent.com/leogarciacont/portafolio-leo/main/assets/videos/arduino/';
   document.querySelectorAll('#arduino-videos-fullhd [data-arduino-video]').forEach(function(card){
-    var video=card.querySelector('video'), note=card.querySelector('.av-pending'), src=video.querySelector('source').src;
-    fetch(src,{method:'HEAD'}).then(function(res){
-      if(res.ok){video.hidden=false;note.hidden=true}
-    }).catch(function(){});
+    var video=card.querySelector('video');
+    var note=card.querySelector('.av-pending');
+    var source=video&&video.querySelector('source');
+    var link=card.querySelector('a[href]');
+    if(!source)return;
+    var publishedUrl=source.src;
+    var match=publishedUrl.match(/arduino-\d{2}\.mp4/);
+    if(!match)return;
+    var filename=match[0];
+    function reveal(){
+      note.hidden=true;
+      video.hidden=false;
+    }
+    function fallback(){
+      var originalUrl=rawBase+filename;
+      source.src=originalUrl;
+      if(link)link.href=originalUrl;
+      video.preload='metadata';
+      video.addEventListener('loadedmetadata',reveal,{once:true});
+      video.addEventListener('error',function(){
+        video.hidden=true;
+        note.hidden=false;
+        note.textContent='No se puede cargar '+filename+'. Comprueba si ya está en GitHub.';
+      },{once:true});
+      video.load();
+    }
+    fetch(publishedUrl,{method:'HEAD',cache:'no-store'}).then(function(response){
+      if(response.ok)reveal();
+      else fallback();
+    }).catch(fallback);
   });
 })();
 </script>
