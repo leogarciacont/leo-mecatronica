@@ -830,8 +830,8 @@ void loop()
 # Videos de las prácticas de Arduino
 
 <div id="arduino-videos-fullhd">
-<p>Galería de <strong>22 archivos MP4</strong> organizados según los tres bloques del reporte: 10 del primer bloque, 7 del segundo y 5 del tercero. Contiene <strong>19 grabaciones distintas y 3 repeticiones claramente identificadas</strong> de ejercicios de condición, para completar provisionalmente los 22 espacios solicitados. Una repetición extra se sustituirá si se recupera la grabación original faltante.</p>
-<p>Los reproductores se activarán una vez que subas los 22 MP4 a la carpeta de Arduino en GitHub. Los archivos se cargan al reproducirlos para reducir el tiempo de apertura de la página.</p>
+<p>Galería de <strong>21 archivos MP4</strong> organizados según los tres bloques del reporte: 10 del primer bloque, 7 del segundo y 5 del tercero. Contiene <strong>19 grabaciones distintas y 2 repeticiones identificadas</strong> de ejercicios de condición, con una grabación todavía pendiente de identificar para completar los 22 espacios previstos.</p>
+<p>Los reproductores se activarán una vez que subas los 21 MP4 disponibles a la carpeta de Arduino en GitHub. Los archivos se cargan al reproducirlos para reducir el tiempo de apertura de la página.</p>
 <style>
 #arduino-videos-fullhd .av-group{border:1px solid #d8e1e7;border-radius:12px;margin:18px 0;overflow:hidden;background:#fff}
 #arduino-videos-fullhd .av-group summary{padding:16px;font-weight:700;background:#f1f6f8;cursor:pointer}
@@ -913,7 +913,7 @@ void loop()
 </article>
 </div></details>
 
-<details class="av-group"><summary>Bloque 2 · Entradas digitales y condiciones (ejercicios 10–16) · 7 videos</summary><p>Siete posiciones. Los videos 15, 16 y 17 reutilizan demostraciones con condiciones; el tercero es una copia adicional provisional para llegar a 22 archivos sin inventar una nueva grabación.</p><div class="av-grid">
+<details class="av-group"><summary>Bloque 2 · Entradas digitales y condiciones (ejercicios 10–16) · 6 videos</summary><p>Seis grabaciones disponibles: cuatro originales y dos repeticiones de demostraciones con condiciones. Falta identificar una grabación para cubrir los siete ejercicios.</p><div class="av-grid">
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 11</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-11.mp4</code></p>
@@ -950,19 +950,13 @@ void loop()
 <video controls playsinline preload="none" class="" aria-label="Repetición de práctica con condición" hidden><source src="{{ '/assets/videos/arduino/arduino-16.mp4' | relative_url }}" type="video/mp4"></video></div>
 <a href="{{ '/assets/videos/arduino/arduino-16.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 16</a>
 </article>
-<article class="av-card" data-arduino-video>
-<div class="av-head"><strong>Video 17 · condición repetida</strong><small>Repetición · H.264</small></div>
-<div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-17.mp4</code></p>
-<video controls playsinline preload="none" class="" aria-label="Repetición de práctica con condición" hidden><source src="{{ '/assets/videos/arduino/arduino-17.mp4' | relative_url }}" type="video/mp4"></video></div>
-<a href="{{ '/assets/videos/arduino/arduino-17.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 17</a>
-</article>
 </div></details>
 
 <details class="av-group"><summary>Bloque 3 · Servomotores (ejercicios 17–22) · 5 videos</summary><p>Cinco grabaciones de servomotores y potenciómetros. La práctica con fuente externa no fue grabada y se agregará posteriormente.</p><div class="av-grid">
 <article class="av-card" data-arduino-video>
-<div class="av-head"><strong>Video 18</strong><small>1080p · H.264</small></div>
+<div class="av-head"><strong>Ejercicio 17 · Inicio Servo</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-18.mp4</code></p>
-<video controls playsinline preload="none" class="" aria-label="Video 18 de Arduino" hidden><source src="{{ '/assets/videos/arduino/arduino-18.mp4' | relative_url }}" type="video/mp4"></video></div>
+<video controls playsinline preload="none" class="" aria-label="Ejercicio 17, inicio de servomotor, archivo Arduino 18" hidden><source src="{{ '/assets/videos/arduino/arduino-18.mp4' | relative_url }}" type="video/mp4"></video></div>
 <a href="{{ '/assets/videos/arduino/arduino-18.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 18</a>
 </article>
 <article class="av-card" data-arduino-video>
