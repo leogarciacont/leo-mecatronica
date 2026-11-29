@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Inicio
+title: "01 · Inicio"
 nav_order: 1
 ---
 
@@ -22,17 +22,17 @@ Bienvenido a mi portafolio de proyectos y prácticas de ingeniería. Aquí reún
 
 <div class="portfolio-links">
   <a class="portfolio-link" href="{{ '/04-estilos/' | relative_url }}" target="_blank" rel="noopener noreferrer">
-    <strong>Acerca de mí</strong>
+    <strong>02 · Acerca de mí</strong>
     <span>Mi formación, intereses, experiencia y objetivos.</span>
     <small>Abrir sección ↗</small>
   </a>
   <a class="portfolio-link" href="{{ '/03-markdown/' | relative_url }}" target="_blank" rel="noopener noreferrer">
-    <strong>Semana 1</strong>
+    <strong>03 · Semana 1</strong>
     <span>Proceso de creación y personalización del portafolio en GitHub Pages.</span>
     <small>Abrir sección ↗</small>
   </a>
   <a class="portfolio-link" href="{{ '/02-reporte1/' | relative_url }}" target="_blank" rel="noopener noreferrer">
-    <strong>Reporte 1 · Arduino</strong>
+    <strong>04 · Reporte Arduino</strong>
     <span>Prácticas con LEDs, entradas digitales, condiciones y servomotores, con demostraciones en video.</span>
     <small>Abrir sección ↗</small>
   </a>
@@ -52,7 +52,7 @@ Bienvenido a mi portafolio de proyectos y prácticas de ingeniería. Aquí reún
     <small>Abrir sección ↗</small>
   </a>
   <a class="portfolio-link" href="{{ '/08-cnc/' | relative_url }}" target="_blank" rel="noopener noreferrer">
-    <strong>08 · CNC</strong>
+    <strong>08 · CNC con lápiz 3D</strong>
     <span>Construcción de la estructura, fabricación digital y montaje mecánico.</span>
     <small>Abrir sección ↗</small>
   </a>
