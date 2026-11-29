@@ -830,8 +830,8 @@ void loop()
 # Videos de las prácticas de Arduino
 
 <div id="arduino-videos-fullhd">
-<p>Galería de <strong>21 archivos MP4</strong> organizados según los tres bloques del reporte: 10 del primer bloque, 7 del segundo y 5 del tercero. Contiene <strong>19 grabaciones distintas y 2 repeticiones identificadas</strong> de ejercicios de condición, con una grabación todavía pendiente de identificar para completar los 22 espacios previstos.</p>
-<p>Los reproductores se activarán una vez que subas los 21 MP4 disponibles a la carpeta de Arduino en GitHub. Los archivos se cargan al reproducirlos para reducir el tiempo de apertura de la página.</p>
+<p>El reporte contiene <strong>23 ejercicios (00–22)</strong> distribuidos en tres bloques. Se contemplan <strong>22 posiciones de evidencia</strong>: diez en 00–09, siete en 10–16 y cinco en 17–21. Los ejercicios 14 y 15 reutilizan demostraciones de condiciones; el 16 es el contador de LEDs y el 22 (fuente externa) sigue sin grabarse. Por ahora hay 21 reproductores vinculados y una posición por identificar para completar la evidencia.</p>
+<p>Los reproductores se activan cuando estén subidos los archivos MP4 correspondientes. Los videos se cargan solo al reproducirlos para reducir el tiempo de apertura de la página.</p>
 <style>
 #arduino-videos-fullhd .av-group{border:1px solid #d8e1e7;border-radius:12px;margin:18px 0;overflow:hidden;background:#fff}
 #arduino-videos-fullhd .av-group summary{padding:16px;font-weight:700;background:#f1f6f8;cursor:pointer}
@@ -850,7 +850,7 @@ void loop()
 @media(max-width:650px){#arduino-videos-fullhd .av-grid{grid-template-columns:1fr}}
 </style>
 
-<details class="av-group" open><summary>Bloque 1 · Prácticas iniciales (ejercicios 00–09) · 10 videos</summary><p>Diez posiciones para las prácticas iniciales de Arduino, LED, display y contador.</p><div class="av-grid">
+<details class="av-group" open><summary>Bloque 1 · Ejercicios 00–09 · 10 videos</summary><p>Diez posiciones para las prácticas iniciales de Arduino, LED, display y contador.</p><div class="av-grid">
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 01</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-01.mp4</code></p>
@@ -913,7 +913,7 @@ void loop()
 </article>
 </div></details>
 
-<details class="av-group"><summary>Bloque 2 · Entradas digitales y condiciones (ejercicios 10–16) · 6 videos</summary><p>Seis grabaciones disponibles: cuatro originales y dos repeticiones de demostraciones con condiciones. Falta identificar una grabación para cubrir los siete ejercicios.</p><div class="av-grid">
+<details class="av-group"><summary>Bloque 2 · Entradas digitales, condiciones y contador de LEDs (ejercicios 10–16)</summary><p>Ejercicios 10, 11, 12 y 13: entradas digitales; 14 y 15: condiciones con videos reutilizados; 16: contador de LEDs. Se reservó un espacio para vincular correctamente el video del contador sin añadir una tercera copia de las condiciones.</p><div class="av-grid">
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Video 11</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-11.mp4</code></p>
@@ -939,20 +939,24 @@ void loop()
 <a href="{{ '/assets/videos/arduino/arduino-14.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 14</a>
 </article>
 <article class="av-card" data-arduino-video>
-<div class="av-head"><strong>Video 15 · condición repetida</strong><small>Repetición · H.264</small></div>
+<div class="av-head"><strong>Ejercicio 14 · condición (video reutilizado)</strong><small>Repetición · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-15.mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Repetición de práctica con condición" hidden><source src="{{ '/assets/videos/arduino/arduino-15.mp4' | relative_url }}" type="video/mp4"></video></div>
 <a href="{{ '/assets/videos/arduino/arduino-15.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 15</a>
 </article>
 <article class="av-card" data-arduino-video>
-<div class="av-head"><strong>Video 16 · condición repetida</strong><small>Repetición · H.264</small></div>
+<div class="av-head"><strong>Ejercicio 15 · condición (video reutilizado)</strong><small>Repetición · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-16.mp4</code></p>
 <video controls playsinline preload="none" class="" aria-label="Repetición de práctica con condición" hidden><source src="{{ '/assets/videos/arduino/arduino-16.mp4' | relative_url }}" type="video/mp4"></video></div>
 <a href="{{ '/assets/videos/arduino/arduino-16.mp4' | relative_url }}" target="_blank" rel="noopener">Abrir video 16</a>
 </article>
+<article class="av-card" aria-label="Ejercicio 16, contador de LEDs">
+<div class="av-head"><strong>Ejercicio 16 · Contador de LEDs</strong><small>Video por vincular</small></div>
+<div class="av-stage"><p class="av-pending">Grabación del contador de LEDs pendiente de identificar correctamente. No es una repetición del ejercicio de condiciones.</p></div>
+</article>
 </div></details>
 
-<details class="av-group"><summary>Bloque 3 · Servomotores (ejercicios 17–22) · 5 videos</summary><p>Cinco grabaciones de servomotores y potenciómetros. La práctica con fuente externa no fue grabada y se agregará posteriormente.</p><div class="av-grid">
+<details class="av-group"><summary>Bloque 3 · Ejercicios 17–22 · 5 videos grabados</summary><p>Cinco grabaciones de servomotores y potenciómetros. La práctica con fuente externa no fue grabada y se agregará posteriormente.</p><div class="av-grid">
 <article class="av-card" data-arduino-video>
 <div class="av-head"><strong>Ejercicio 17 · Inicio Servo</strong><small>1080p · H.264</small></div>
 <div class="av-stage"><p class="av-pending">Archivo pendiente de subir: <code>arduino-18.mp4</code></p>
