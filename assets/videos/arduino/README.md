@@ -1,19 +1,14 @@
-# Evidencias del reporte de Arduino
+# Evidencias de Arduino — 21 videos
 
-## Organización confirmada
+El reporte contiene **21 videos en total: 19 grabaciones distintas + 2 copias de condiciones** utilizadas para los ejercicios **14 y 15**. No hay tercera repetición.
 
-| Bloque | Ejercicios | Evidencia |
-|---|---|---|
-| 1 | 00–09 | 10 videos según la organización del autor |
-| 2 | 10–16 | 7 espacios: 10–13 entradas digitales, 14 y 15 condiciones con dos videos reutilizados, 16 contador de LEDs |
-| 3 | 17–22 | 5 videos de servomotores para 17–21; 22 (fuente externa) sin grabación |
+- **Bloque 1 (00–09):** 10 videos.
+- **Bloque 2 (10–16):** 6 reproductores actualmente asociados; los videos de los ejercicios 14 y 15 son las dos copias de condiciones. El **ejercicio 16 es el contador de LEDs**, y su correspondencia exacta con un archivo original requiere verificarse.
+- **Bloque 3 (17–21):** 5 videos de servomotores. El ejercicio 22 (fuente externa) no se grabó.
 
-El reporte incluye **22 espacios de evidencia**, con **21 reproductores vinculados** y un espacio pendiente de asociación correcta para el video del **ejercicio 16 (contador de LEDs)**. Los 21 archivos de la selección disponible contienen 19 grabaciones distintas y dos repeticiones por condiciones.
+Los archivos a subir con los nombres ya vinculados a `02-reporte1.md` son:
+`arduino-01.mp4` a `arduino-16.mp4`, y `arduino-18.mp4` a `arduino-22.mp4`.
 
-### Archivos
+Los archivos `arduino-15.mp4` y `arduino-16.mp4` son las dos copias reutilizadas en las condiciones (14 y 15).
 
-Subir como `arduino-01.mp4` hasta `arduino-16.mp4` y `arduino-18.mp4` hasta `arduino-22.mp4`, según lo vinculado en `02-reporte1.md`. **No subir `arduino-17.mp4` de la entrega anterior**: era una tercera copia de condiciones, no el contador.
-
-El archivo `arduino-18.mp4` corresponde al **ejercicio 17, Inicio Servo**. El nombre del archivo no equivale necesariamente al número de ejercicio.
-
-La grabación correcta para el ejercicio 16 necesita identificarse antes de enlazarla o renombrarla: no debe inventarse ni sustituirse por una repetición de condiciones.
+**No subas `arduino-17.mp4`** de la entrega anterior: fue una tercera copia sobrante. El nombre de archivo `arduino-18.mp4` corresponde al ejercicio 17, Inicio Servo. Los nombres de archivo no son equivalentes a los números de ejercicio.
