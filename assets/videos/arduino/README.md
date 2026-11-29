@@ -1,13 +1,12 @@
-# Videos de Arduino para GitHub Pages
+# Archivos de video de Arduino
 
-Subir los **21 archivos MP4** con los nombres exactos `arduino-01.mp4` a `arduino-21.mp4`.
+Los **21 videos MP4** ya están subidos al repositorio. La página `02-reporte1.md` enlaza los nombres reales:
 
-- 19 grabaciones originales distintas.
-- **2 videos reutilizados solamente:** `arduino-14.mp4` es copia de `arduino-12.mp4` y `arduino-15.mp4` es copia de `arduino-13.mp4`.
-- `arduino-16.mp4` **NO es repetido**; está reservado en el reporte para el **ejercicio 16 (contador de LEDs)**. Su correspondencia visual exacta aún debe confirmarse.
-- Primer bloque (ejercicios 00–09): 10 videos.
-- Segundo bloque (ejercicios 10–16): 6 videos asociados provisionalmente, incluidos los dos reutilizados. Existe un ejercicio aún sin correspondencia verificada: no se ha inventado una grabación.
-- Tercer bloque (ejercicios 17–21): 5 videos de servomotores. El ejercicio 22 (fuente externa) no se ha grabado.
-- Los nombres de los archivos no deben confundirse con los números de ejercicio: el primer video se llama `arduino-01.mp4` y el reporte comienza con la práctica 00.
+- `arduino-01.mp4`, `arduino-02.mp4`, `arduino-03.mp4`.
+- `arduino-04(1).mp4` hasta `arduino-21(1).mp4`.
 
-Los reproductores en `02-reporte1.md` están configurados para esta nueva secuencia de **01 a 21**, sin saltos. No subir los archivos de las versiones anteriores con numeración 01 a 22; usar la última entrega.
+El sufijo `(1)` forma parte del nombre de los archivos 04–21; no lo elimines sin actualizar los enlaces de la página. Las rutas de los reproductores se corrigieron para que coincidan con los archivos.
+
+La selección es de **19 grabaciones distintas más dos videos de condiciones reutilizados (ejercicios 14 y 15)**. El ejercicio 16 es el contador de LEDs, no un video repetido. El ejercicio de fuente externa aún no se ha grabado.
+
+Los videos se cargan desde GitHub Pages cuando están disponibles; si GitHub Pages responde 404, el reproductor prueba la dirección original del archivo en el repositorio.
