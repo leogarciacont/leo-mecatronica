@@ -140,8 +140,8 @@ Como punto de partida, se propone una **altura de capa de aproximadamente 1 mm**
 La siguiente imagen muestra un modelo tridimensional adicional compartido para la etapa de adaptación de la herramienta. Esta referencia visual permite estudiar su geometría antes de decidir cómo fijar el lápiz 3D al carro del eje Z. **Todavía se requiere comprobar el ajuste con las dimensiones reales del lápiz y del soporte.**
 
 <figure class="cnc-photo">
-<img src="{{ '/assets/impresion3d/12504.jpg' | relative_url }}" alt="Modelo tridimensional en visor digital compartido para el desarrollo de la sujeción del lápiz 3D" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<div class="placeholder"><strong>Imagen pendiente de subir</strong><span>12504.jpg</span></div>
+<img src="{{ '/assets/impresion3d/image-1794968722488.jpg' | relative_url }}" alt="Modelo tridimensional en visor digital compartido para el desarrollo de la sujeción del lápiz 3D" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Imagen pendiente de subir</strong><span>image-1794968722488.jpg</span></div>
 <figcaption>Referencia digital del diseño asociado a la adaptación de la herramienta. El soporte definitivo se validará sobre la máquina.</figcaption>
 </figure>
 
