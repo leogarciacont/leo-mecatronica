@@ -27,13 +27,13 @@ El trabajo manual requiere decidir las dimensiones, organizar las piezas y revis
 
 <div class="print3d-grid">
 <figure class="print3d-media">
-  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/11975.jpg' | relative_url }}" alt="Vista CAD frontal de abeja tridimensional diseñada manualmente" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
-  <div class="print3d-missing">Fotografía pendiente de subir: <code>11975.jpg</code></div>
+  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/IMG-20261018-WA0037.jpeg' | relative_url }}" alt="Vista CAD frontal de abeja tridimensional diseñada manualmente" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <div class="print3d-missing">Fotografía pendiente de subir: <code>IMG-20261018-WA0037.jpeg</code></div>
   <figcaption>Vista del cuerpo, rostro y puntos de unión de la abeja.</figcaption>
 </figure>
 <figure class="print3d-media">
-  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/12011.jpg' | relative_url }}" alt="Ensamble CAD de la abeja con alas articuladas vistas desde arriba" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
-  <div class="print3d-missing">Fotografía pendiente de subir: <code>12011.jpg</code></div>
+  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/image-1792478797677.jpg' | relative_url }}" alt="Ensamble CAD de la abeja con alas articuladas vistas desde arriba" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <div class="print3d-missing">Fotografía pendiente de subir: <code>image-1792478797677.jpg</code></div>
   <figcaption>Detalle de las alas, uniones y su disposición dentro del ensamble.</figcaption>
 </figure>
 </div>
@@ -43,8 +43,8 @@ El trabajo manual requiere decidir las dimensiones, organizar las piezas y revis
 El diseño no termina con la apariencia exterior. Al integrar varias piezas hay que prestar atención a la **coincidencia de los orificios, el movimiento de las articulaciones y los espacios entre componentes**. La imagen siguiente muestra el modelo desde otro ángulo, lo que ayuda a revisar la posición relativa de las piezas.
 
 <figure class="print3d-media">
-  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/12012.jpg' | relative_url }}" alt="Modelo de la abeja abierta en visor tridimensional" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
-  <div class="print3d-missing">Fotografía pendiente de subir: <code>12012.jpg</code></div>
+  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/image-1792479435068.jpg' | relative_url }}" alt="Modelo de la abeja abierta en visor tridimensional" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <div class="print3d-missing">Fotografía pendiente de subir: <code>image-1792479435068.jpg</code></div>
   <figcaption>Revisión del modelo desde un ángulo distinto en el visor 3D.</figcaption>
 </figure>
 
@@ -53,16 +53,16 @@ El diseño no termina con la apariencia exterior. Al integrar varias piezas hay 
 Después del modelado, el archivo se visualizó en un visor de modelos STL. Esta etapa permite comprobar la forma general de la figura fuera del entorno del CAD y observar posibles problemas antes de imprimirla.
 
 <figure class="print3d-media">
-  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/11905.jpg' | relative_url }}" alt="Vista de la abeja en un visor STL con modelo azul claro" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
-  <div class="print3d-missing">Fotografía pendiente de subir: <code>11905.jpg</code></div>
+  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/IMG-20261015-WA0096.jpeg' | relative_url }}" alt="Vista de la abeja en un visor STL con modelo azul claro" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <div class="print3d-missing">Fotografía pendiente de subir: <code>IMG-20261015-WA0096.jpeg</code></div>
   <figcaption>Modelo abierto en un visor de archivos STL antes de su fabricación.</figcaption>
 </figure>
 
 ### 1.4 Grabación del proceso de diseño
 
 <figure class="print3d-video">
-  <video controls playsinline preload="metadata" poster="{{ '/assets/impresion3d/12011.jpg' | relative_url }}" aria-label="Grabación del diseño de la abeja en CAD">
-    <source src="{{ '/assets/impresion3d/impresion3d-abeja-diseno.mp4' | relative_url }}" type="video/mp4">
+  <video controls playsinline preload="metadata" poster="{{ '/assets/impresion3d/image-1792478797677.jpg' | relative_url }}" aria-label="Grabación del diseño de la abeja en CAD">
+    <source src="{{ '/assets/impresion3d/VID_20261019_002519.mp4' | relative_url }}" type="video/mp4">
     Tu navegador no puede reproducir este video.
   </video>
   <figcaption>Grabación del modelo de la abeja en el programa CAD. El video se visualizará al subir el archivo MP4.</figcaption>
@@ -74,20 +74,20 @@ Una vez preparado el diseño, se llevó a una **impresora 3D Creality**. Las fot
 
 <div class="print3d-grid">
 <figure class="print3d-media">
-  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/12047.jpg' | relative_url }}" alt="Impresora 3D Creality fabricando piezas blancas del modelo" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
-  <div class="print3d-missing">Fotografía pendiente de subir: <code>12047.jpg</code></div>
+  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/IMG_20261020_152254.jpg' | relative_url }}" alt="Impresora 3D Creality fabricando piezas blancas del modelo" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <div class="print3d-missing">Fotografía pendiente de subir: <code>IMG_20261020_152254.jpg</code></div>
   <figcaption>Piezas de la abeja durante el proceso de fabricación.</figcaption>
 </figure>
 <figure class="print3d-media">
-  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/12048.jpg' | relative_url }}" alt="Varias piezas blancas impresas en la plataforma de la impresora Creality" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
-  <div class="print3d-missing">Fotografía pendiente de subir: <code>12048.jpg</code></div>
+  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/IMG-20261020-WA0025.jpeg' | relative_url }}" alt="Varias piezas blancas impresas en la plataforma de la impresora Creality" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <div class="print3d-missing">Fotografía pendiente de subir: <code>IMG-20261020-WA0025.jpeg</code></div>
   <figcaption>Piezas impresas sobre la base de fabricación.</figcaption>
 </figure>
 </div>
 
 <figure class="print3d-media print3d-wide">
-  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/12049.jpg' | relative_url }}" alt="Figura blanca de abeja impresa y ensamblada" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
-  <div class="print3d-missing">Fotografía pendiente de subir: <code>12049.jpg</code></div>
+  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/IMG-20261020-WA0027.jpeg' | relative_url }}" alt="Figura blanca de abeja impresa y ensamblada" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <div class="print3d-missing">Fotografía pendiente de subir: <code>IMG-20261020-WA0027.jpeg</code></div>
   <figcaption>Resultado físico mostrado: abeja impresa en 3D, con sus componentes ensamblados.</figcaption>
 </figure>
 
@@ -98,8 +98,8 @@ Para la segunda figura utilicé un **modelo de gólem de cobre generado mediante
 La imagen muestra un modelo de estilo cúbico, con cabeza, cuerpo, brazos, piernas y un elemento superior característico. El archivo se presenta como **STL de 48 mm** en la evidencia compartida.
 
 <figure class="print3d-media print3d-wide">
-  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/11895.png' | relative_url }}" alt="Render de un gólem de cobre de apariencia cúbica, STL de 48 milímetros, generado con IA" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
-  <div class="print3d-missing">Fotografía pendiente de subir: <code>11895.png</code></div>
+  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/Etapa_5_modelo_completo.png' | relative_url }}" alt="Render de un gólem de cobre de apariencia cúbica, STL de 48 milímetros, generado con IA" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <div class="print3d-missing">Fotografía pendiente de subir: <code>Etapa_5_modelo_completo.png</code></div>
   <figcaption>Modelo de gólem de cobre generado con IA, presentado como archivo STL de 48 mm.</figcaption>
 </figure>
 
