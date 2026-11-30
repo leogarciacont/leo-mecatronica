@@ -51,9 +51,14 @@ Bienvenido a mi portafolio de proyectos y prácticas de ingeniería. Aquí reún
     <span>Diseño, corte láser y ensamble de piezas.</span>
     <small>Abrir sección ↗</small>
   </a>
-  <a class="portfolio-link" href="{{ '/08-cnc/' | relative_url }}" target="_blank" rel="noopener noreferrer">
-    <strong>08 · CNC con lápiz 3D</strong>
-    <span>Construcción de la estructura, fabricación digital y montaje mecánico.</span>
+  <a class="portfolio-link" href="{{ '/08-impresion-3d/' | relative_url }}" target="_blank" rel="noopener noreferrer">
+    <strong>08 · Impresión 3D</strong>
+    <span>La abeja que diseñé yo frente al gólem de cobre generado con IA: del CAD a la impresión y comparación de procesos.</span>
+    <small>Abrir sección ↗</small>
+  </a>
+  <a class="portfolio-link" href="{{ '/09-cnc/' | relative_url }}" target="_blank" rel="noopener noreferrer">
+    <strong>09 · CNC con lápiz 3D</strong>
+    <span>Diseño y montaje de una CNC de tres ejes, hardware y adaptación de la herramienta.</span>
     <small>Abrir sección ↗</small>
   </a>
 </div>
