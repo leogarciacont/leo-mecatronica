@@ -17,9 +17,9 @@ El objetivo fue comparar lo que implica **crear y ajustar una geometría manualm
 
 No se trata de comparar únicamente cuál figura se ve mejor. La diferencia importante está en **quién toma las decisiones de diseño**, cuánto control se tiene sobre las piezas, qué ajustes necesita el modelo y cómo se comprueba su viabilidad en la fabricación.
 
-## 1. Proyecto 1 — Diseño de mano robotica
+## 1. Proyecto 1 — Diseño de Abeja
 
-### 1.1 Modeladodo
+### 1.1 Modelado
 
 Para la abeja trabajé directamente sobre su geometría en un programa de **diseño asistido por computadora (CAD)**. El modelo tiene una apariencia geométrica de bloques, con cuerpo, cabeza, elementos de unión y partes móviles o articuladas, especialmente en la zona de las alas.
 
