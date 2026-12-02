@@ -11,7 +11,7 @@ permalink: /08-impresion-3d/
 
 ## Introducción
 
-En esta práctica trabajé con **dos modelos tridimensionales desarrollados de maneras diferentes**: una **abeja que diseñé personalmente** y un **gólem de cobre cuyo modelo fue generado mediante inteligencia artificial**.
+En esta práctica trabajé con **dos modelelos 3D**: una **mano robotica diseñada por mí** y un **casco de Halo cuyo modelo fue generado mediante inteligencia artificial**.
 
 El objetivo fue comparar lo que implica **crear y ajustar una geometría manualmente** frente a partir de una propuesta generada por una herramienta de IA, así como observar qué sucede cuando un diseño digital se lleva a la impresión 3D.
 
