@@ -155,6 +155,70 @@ La siguiente imagen presenta el estado de uno de los montajes realizados: perfil
 <figcaption>Vista del ensamble mecánico en una de sus etapas más avanzadas.</figcaption>
 </figure>
 
+### Evidencia adicional del diseño CAD y ensamble
+
+Estas fotografías documentan otras piezas creadas en **SolidWorks** y el progreso del montaje físico. Se conserva la distinción entre modelos digitales y componentes instalados, ya que las imágenes muestran etapas diferentes del proyecto.
+
+#### Diseño de componentes de sujeción
+
+Los modelos CAD permiten revisar la forma de los soportes, la distribución de perforaciones y su relación con otros elementos del conjunto. El diseño del soporte del lápiz 3D considera también su posición en el carro del eje Z.
+
+<figure class="cnc-photo">
+<img src="{{ '/assets/cnc-avances/19395.jpg' | relative_url }}" alt="Pieza de sujeción ovalada con tres perforaciones, diseñada en SolidWorks" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>19395.jpg</span></div>
+<figcaption>Diseño de una placa de unión en SolidWorks, con alojamiento central y perforaciones para fijación.</figcaption>
+</figure>
+
+<figure class="cnc-photo">
+<img src="{{ '/assets/cnc-avances/19396.jpg' | relative_url }}" alt="Placa alargada roja con perforaciones y soporte lateral en SolidWorks" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>19396.jpg</span></div>
+<figcaption>Modelo CAD de una placa de montaje con perforaciones y soporte inferior.</figcaption>
+</figure>
+
+<figure class="cnc-photo">
+<img src="{{ '/assets/cnc-avances/19397.jpg' | relative_url }}" alt="Soporte acodado de lápiz 3D con perforaciones y ranuras en SolidWorks" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>19397.jpg</span></div>
+<figcaption>Diseño de soporte para la adaptación de la herramienta al sistema de movimiento.</figcaption>
+</figure>
+
+#### Avance del bastidor y sus mecanismos
+
+En el proceso de ensamble se observa la colocación de perfiles de aluminio, escuadras, tornillería y una varilla de avance. Las fotografías permiten comparar la estructura en diferentes etapas, antes y después de integrar el marco superior.
+
+<figure class="cnc-photo">
+<img src="{{ '/assets/cnc-avances/19388.jpg' | relative_url }}" alt="Base CNC con perfiles de aluminio y husillo instalado sobre mesa" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>19388.jpg</span></div>
+<figcaption>Estructura de base con husillo y apoyos mecánicos.</figcaption>
+</figure>
+
+<figure class="cnc-photo">
+<img src="{{ '/assets/cnc-avances/19386.jpg' | relative_url }}" alt="Estructura CNC con bastidor vertical de perfiles de aluminio" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>19386.jpg</span></div>
+<figcaption>Integración de las columnas y el travesaño superior.</figcaption>
+</figure>
+
+#### Componente de accionamiento
+
+La evidencia siguiente muestra un motor paso a paso unido a una pieza impresa, junto con el cableado y componentes de guiado. Corresponde a la preparación del mecanismo; todavía es necesario documentar la instalación y prueba de funcionamiento sobre la máquina.
+
+<figure class="cnc-photo">
+<img src="{{ '/assets/cnc-avances/19387.jpg' | relative_url }}" alt="Motor paso a paso con cableado y soporte impreso para carro de CNC" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>19387.jpg</span></div>
+<figcaption>Conjunto de motor, cableado y soporte fabricado para el sistema móvil.</figcaption>
+</figure>
+
+#### Video del montaje
+
+La grabación original registra una etapa del desarrollo de la CNC. Se integra **sin recompresión ni modificación del archivo**, conservando su resolución y calidad de origen.
+
+<figure class="cnc-photo wide">
+<video controls playsinline preload="metadata" style="display:block;width:100%;height:auto;max-height:650px;background:#10151b;border-radius:12px">
+<source src="{{ '/assets/cnc-avances/19398.mp4' | relative_url }}" type="video/mp4">
+Tu navegador no puede reproducir el archivo.
+</video>
+<figcaption>Registro audiovisual original del proceso de montaje y ajustes de la CNC.</figcaption>
+</figure>
+
 ## 6. Hardware y conexiones
 
 Para controlar los tres ejes se plantea utilizar un **Arduino UNO**, una **CNC Shield V3**, **drivers A4988** y motores **NEMA 17**.
