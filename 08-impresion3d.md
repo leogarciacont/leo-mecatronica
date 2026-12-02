@@ -11,7 +11,7 @@ permalink: /08-impresion-3d/
 
 ## Introducción
 
-En esta práctica trabajé con **dos modelelos 3D**: una **mano robotica diseñada por mí** y un **casco de Halo cuyo modelo fue generado mediante inteligencia artificial**.
+En esta práctica trabajé con **dos modelelos 3D**: una **abeja de minecraft hecha por mí** y un **golem de hierro cuyo modelo fue generado mediante inteligencia artificial**.
 
 El objetivo fue comparar lo que implica **crear y ajustar una geometría manualmente** frente a partir de una propuesta generada por una herramienta de IA, así como observar qué sucede cuando un diseño digital se lleva a la impresión 3D.
 
@@ -19,7 +19,7 @@ No se trata de comparar únicamente cuál figura se ve mejor. La diferencia impo
 
 ## 1. Proyecto 1 — Diseño de mano robotica
 
-### 1.1 Modelado en Tinkercad
+### 1.1 Modeladodo
 
 Para la abeja trabajé directamente sobre su geometría en un programa de **diseño asistido por computadora (CAD)**. El modelo tiene una apariencia geométrica de bloques, con cuerpo, cabeza, elementos de unión y partes móviles o articuladas, especialmente en la zona de las alas.
 
