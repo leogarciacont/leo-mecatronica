@@ -56,6 +56,18 @@ Primero se diseñaron las **seis caras** que formarían el cubo. En los bordes s
 
 La parte más importante de esta etapa fue comprobar que las uniones coincidieran entre sí. Si una pestaña queda fuera de posición o una ranura tiene una medida incorrecta, el cubo puede no cerrar correctamente.
 
+### Diseño 2D en SolidWorks
+
+Antes de realizar el corte láser, diseñé las caras del cubo mediante **croquis 2D en SolidWorks**. En la imagen se observan dos perfiles con cotas en milímetros que definen los tramos rectos, así como las pestañas y ranuras necesarias para unir las caras de MDF.
+
+Las dimensiones y las posiciones de estos encajes se revisaron en el diseño para que las piezas pudieran ensamblarse después del corte. Tener un croquis acotado permitió comprobar la geometría y detectar posibles diferencias entre las uniones antes de preparar el archivo para la cortadora.
+
+<figure style="max-width:930px;margin:18px auto 26px;text-align:center">
+  <img src="{{ '/assets/img/cubo-diseno-2d-solidworks.jpg' | relative_url }}" alt="Croquis 2D de dos caras del cubo de MDF en SolidWorks, con cotas y ranuras para el ensamble" style="width:100%;height:auto;border:1px solid #d7dce1;border-radius:12px" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+  <p style="display:none;padding:24px;border:1px dashed #b7c6d1;border-radius:10px;color:#60717c">Imagen de SolidWorks pendiente de subir a GitHub: <code>cubo-diseno-2d-solidworks.jpg</code></p>
+  <figcaption class="caption">Diseño 2D acotado en SolidWorks de las caras del cubo, previo al corte láser.</figcaption>
+</figure>
+
 ## 2. Preparación del archivo
 
 Antes de enviar el diseño a la cortadora láser se revisó que:
