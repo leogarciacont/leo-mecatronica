@@ -63,8 +63,8 @@ Antes de realizar el corte láser, diseñé las caras del cubo mediante **croqui
 Las dimensiones y las posiciones de estos encajes se revisaron en el diseño para que las piezas pudieran ensamblarse después del corte. Tener un croquis acotado permitió comprobar la geometría y detectar posibles diferencias entre las uniones antes de preparar el archivo para la cortadora.
 
 <figure style="max-width:930px;margin:18px auto 26px;text-align:center">
-  <img src="{{ '/assets/img/cubo-diseno-2d-solidworks.jpg' | relative_url }}" alt="Croquis 2D de dos caras del cubo de MDF en SolidWorks, con cotas y ranuras para el ensamble" style="width:100%;height:auto;border:1px solid #d7dce1;border-radius:12px" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-  <p style="display:none;padding:24px;border:1px dashed #b7c6d1;border-radius:10px;color:#60717c">Imagen de SolidWorks pendiente de subir a GitHub: <code>cubo-diseno-2d-solidworks.jpg</code></p>
+  <img src="{{ '/assets/img/IMG-20261202-WA0005.jpg' | relative_url }}" alt="Croquis 2D de dos caras del cubo de MDF en SolidWorks, con cotas y ranuras para el ensamble" style="width:100%;height:auto;border:1px solid #d7dce1;border-radius:12px" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+  <p style="display:none;padding:24px;border:1px dashed #b7c6d1;border-radius:10px;color:#60717c">Imagen de SolidWorks pendiente de subir a GitHub: <code>IMG-20261202-WA0005.jpg</code></p>
   <figcaption class="caption">Diseño 2D acotado en SolidWorks de las caras del cubo, previo al corte láser.</figcaption>
 </figure>
 
