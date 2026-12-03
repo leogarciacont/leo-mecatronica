@@ -19,8 +19,6 @@ La arquitectura se toma como referencia del siguiente trabajo:
 
 [Referencia CNC — Huber Girón](https://hubergiron.github.io/cnc/)
 
-<div class="cnc-section-note"><strong>Estado actual:</strong> se dispone de evidencias del diseño de piezas, preparación de perfiles, soportes y montaje de la estructura. La adaptación definitiva del lápiz 3D, la configuración de control y las pruebas completas de impresión se documentarán cuando se realicen.</div>
-
 ## 1. Arquitectura de la CNC
 
 La máquina está planteada con **tres movimientos lineales independientes**, que después se coordinan mediante instrucciones de control:
