@@ -261,6 +261,20 @@ Tras la etapa de diseño se obtuvieron piezas de MDF con perforaciones y bordes 
 <figcaption style="font-size:.91rem;color:#5a6973;margin-top:9px;line-height:1.5">Piezas de MDF, herramientas y elementos de unión durante la preparación mecánica del brazo.</figcaption>
 </figure>
 
+{% assign brazo_media = site.static_files | map: "path" %}
+{% if brazo_media contains "/assets/videos/19381.mp4" %}
+
+### Video del corte de las piezas de MDF
+
+<video class="media-frame" controls playsinline preload="metadata">
+  <source src="{{ '/assets/videos/19381.mp4' | relative_url }}" type="video/mp4">
+  Tu navegador no puede reproducir este video.
+</video>
+
+<p class="caption">Registro del corte de las piezas de MDF del brazo robótico. Video original, sin recompresión.</p>
+
+{% endif %}
+
 ## 2. Montaje de los servomotores
 
 Se instalaron cuatro servomotores:
