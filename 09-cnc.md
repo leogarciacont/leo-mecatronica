@@ -73,7 +73,7 @@ Los perfiles deben cortarse y ajustarse antes del ensamble. La precisión de las
 
 ### Materiales pendientes de fotografiar
 
-Se añadirán imágenes individuales del Arduino UNO, la CNC Shield V3, los drivers, los motores y el lápiz 3D, cuando estén disponibles.
+Más adelante se muestra el motor paso a paso con su soporte y una vista de la CNC Shield con los módulos de control. Queda pendiente documentar por separado el Arduino UNO y el lápiz 3D, así como las pruebas eléctricas del conjunto.
 
 ## 3. Sistema mecánico
 
@@ -90,7 +90,7 @@ Es importante distinguir ambos conceptos: **las guías** restringen la trayector
 La estructura utiliza perfiles de aluminio, con un diseño modular que facilita desmontar componentes y corregir su posición. La base debe mantener la geometría del conjunto para evitar esfuerzos indebidos sobre los carros y mecanismos de avance.
 
 <figure class="cnc-photo">
-<img src="{{ '/assets/img/cnc-03-estructura-base.jpg' | relative_url }}" alt="Base de perfiles de aluminio en montaje con varilla roscada y soportes" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<img src="{{ '/assets/img/cnc-03-estructura-base.jpg' | relative_url }}" alt="Vista frontal del bastidor de aluminio con varilla roscada y soportes" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
 <div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-03-estructura-base.jpg</span></div>
 <figcaption>Vista del bastidor y de la disposición inicial del elemento de avance.</figcaption>
 </figure>
@@ -183,17 +183,11 @@ Los modelos CAD permiten revisar la forma de los soportes, la distribución de p
 
 #### Avance del bastidor y sus mecanismos
 
-En el proceso de ensamble se observa la colocación de perfiles de aluminio, escuadras, tornillería y una varilla de avance. Las fotografías permiten comparar la estructura en diferentes etapas, antes y después de integrar el marco superior.
+En el proceso de ensamble se observa la colocación de perfiles de aluminio, escuadras, tornillería y una varilla de avance. La vista lateral complementa la vista frontal de la base presentada anteriormente y permite apreciar la integración del marco superior.
 
 <figure class="cnc-photo">
-<img src="{{ '/assets/cnc-avances/IMG-20261202-WA0006.jpg' | relative_url }}" alt="Base CNC con perfiles de aluminio y husillo instalado sobre mesa" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>IMG-20261202-WA0006.jpg</span></div>
-<figcaption>Estructura de base con husillo y apoyos mecánicos.</figcaption>
-</figure>
-
-<figure class="cnc-photo">
-<img src="{{ '/assets/cnc-avances/19386.jpg' | relative_url }}" alt="Estructura CNC con bastidor vertical de perfiles de aluminio" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>19386.jpg</span></div>
+<img src="{{ '/assets/cnc-avances/IMG-20261202-WA0008.jpg' | relative_url }}" alt="Estructura CNC con bastidor vertical de perfiles de aluminio" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>IMG-20261202-WA0008.jpg</span></div>
 <figcaption>Integración de las columnas y el travesaño superior, vista lateral del bastidor.</figcaption>
 </figure>
 
@@ -231,17 +225,14 @@ Para controlar los tres ejes se plantea utilizar un **Arduino UNO**, una **CNC S
 
 Antes de energizar el equipo se deberá comprobar el cableado, ajustar la limitación de corriente de los A4988 conforme al motor utilizado y verificar la alimentación adecuada de los distintos componentes.
 
-{% assign cnc_media = site.static_files | map: "path" %}
-{% if cnc_media contains "/assets/cnc-avances/19433.jpg" %}
-
 ### Detalle de la transmisión y electrónica
 
+En la fotografía se aprecia el soporte impreso que sujeta la polea, la banda dentada GT2 sobre el perfil superior y la tarjeta de control con sus módulos y cableado. Esta evidencia documenta el montaje de los componentes, pero no confirma todavía la calibración ni las pruebas de movimiento de los tres ejes.
+
 <figure class="cnc-photo">
-<img src="{{ '/assets/cnc-avances/19433.jpg' | relative_url }}" alt="Soporte de la polea, banda dentada y tarjeta de control CNC en el montaje" loading="lazy" decoding="async">
+<img src="{{ '/assets/cnc-avances/IMG-20261202-WA0021.jpg' | relative_url }}" alt="Soporte de la polea, banda dentada y tarjeta de control CNC en el montaje" loading="lazy" decoding="async">
 <figcaption>Detalle del soporte impreso, la polea, la banda dentada y la electrónica de control durante el montaje.</figcaption>
 </figure>
-
-{% endif %}
 
 ## 7. Software
 
