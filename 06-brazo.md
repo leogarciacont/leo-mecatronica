@@ -246,8 +246,8 @@ Las piezas se unieron mediante puntos de giro y tornillería, procurando que cad
 Antes de fabricar el brazo, las piezas se distribuyeron en un croquis acotado de **SolidWorks**, incluyendo placas, perfiles, orificios para articulaciones y elementos de soporte. El modelo digital ayudó a organizar la geometría de los componentes que después se cortarían y ensamblarían.
 
 <figure class="robot-photo" style="max-width:820px;margin:18px auto 28px;text-align:center">
-<img src="{{ '/assets/img/brazo-croquis-solidworks-2026.jpg' | relative_url }}" alt="Captura del croquis acotado del brazo robótico en SolidWorks" loading="lazy" decoding="async" style="width:100%;max-height:650px;object-fit:contain;border-radius:12px;border:1px solid #d7dce1;background:#f5f7f8" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-<div style="display:none;padding:24px 15px;border:1px dashed #aec3cf;border-radius:10px;color:#536b79">Fotografía pendiente de subir: <code>brazo-croquis-solidworks-2026.jpg</code></div>
+<img src="{{ '/assets/img/brazo-croquis-solidworks-2026-1.jpg' | relative_url }}" alt="Captura del croquis acotado del brazo robótico en SolidWorks" loading="lazy" decoding="async" style="width:100%;max-height:650px;object-fit:contain;border-radius:12px;border:1px solid #d7dce1;background:#f5f7f8" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div style="display:none;padding:24px 15px;border:1px dashed #aec3cf;border-radius:10px;color:#536b79">Fotografía pendiente de subir: <code>brazo-croquis-solidworks-2026-1.jpg</code></div>
 <figcaption style="font-size:.91rem;color:#5a6973;margin-top:9px;line-height:1.5">Croquis de las piezas del brazo robótico en SolidWorks, con medidas y perforaciones para sus articulaciones.</figcaption>
 </figure>
 
@@ -295,8 +295,8 @@ El diagrama ilustra un **Arduino UNO, cuatro potenciómetros y cuatro servomotor
 En la siguiente fotografía se observa el Arduino conectado a una protoboard por medio de varios cables, utilizado durante las pruebas de conexiones y control de los servos.
 
 <figure class="robot-photo" style="max-width:820px;margin:18px auto 28px;text-align:center">
-<img src="{{ '/assets/img/brazo-cableado-arduino-2026.jpg' | relative_url }}" alt="Arduino UNO con conexiones mediante cables multicolores y protoboard durante las pruebas" loading="lazy" decoding="async" style="width:100%;max-height:650px;object-fit:contain;border-radius:12px;border:1px solid #d7dce1;background:#f5f7f8" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-<div style="display:none;padding:24px 15px;border:1px dashed #aec3cf;border-radius:10px;color:#536b79">Fotografía pendiente de subir: <code>brazo-cableado-arduino-2026.jpg</code></div>
+<img src="{{ '/assets/img/brazo-cableado-arduino-2026-1.jpg' | relative_url }}" alt="Arduino UNO con conexiones mediante cables multicolores y protoboard durante las pruebas" loading="lazy" decoding="async" style="width:100%;max-height:650px;object-fit:contain;border-radius:12px;border:1px solid #d7dce1;background:#f5f7f8" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div style="display:none;padding:24px 15px;border:1px dashed #aec3cf;border-radius:10px;color:#536b79">Fotografía pendiente de subir: <code>brazo-cableado-arduino-2026-1.jpg</code></div>
 <figcaption style="font-size:.91rem;color:#5a6973;margin-top:9px;line-height:1.5">Montaje del Arduino y protoboard con cables para las pruebas de control.</figcaption>
 </figure>
 
