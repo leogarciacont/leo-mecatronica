@@ -194,7 +194,7 @@ En el proceso de ensamble se observa la colocación de perfiles de aluminio, esc
 <figure class="cnc-photo">
 <img src="{{ '/assets/cnc-avances/19386.jpg' | relative_url }}" alt="Estructura CNC con bastidor vertical de perfiles de aluminio" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
 <div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>19386.jpg</span></div>
-<figcaption>Integración de las columnas y el travesaño superior. Esta vista adicional sigue pendiente de subir al repositorio.</figcaption>
+<figcaption>Integración de las columnas y el travesaño superior, vista lateral del bastidor.</figcaption>
 </figure>
 
 #### Componente de accionamiento
@@ -230,6 +230,18 @@ Para controlar los tres ejes se plantea utilizar un **Arduino UNO**, una **CNC S
 - **Fuente externa:** alimentará los motores; el cable USB se utilizará para programar y establecer comunicación con la computadora.
 
 Antes de energizar el equipo se deberá comprobar el cableado, ajustar la limitación de corriente de los A4988 conforme al motor utilizado y verificar la alimentación adecuada de los distintos componentes.
+
+{% assign cnc_media = site.static_files | map: "path" %}
+{% if cnc_media contains "/assets/cnc-avances/19433.jpg" %}
+
+### Detalle de la transmisión y electrónica
+
+<figure class="cnc-photo">
+<img src="{{ '/assets/cnc-avances/19433.jpg' | relative_url }}" alt="Soporte de la polea, banda dentada y tarjeta de control CNC en el montaje" loading="lazy" decoding="async">
+<figcaption>Detalle del soporte impreso, la polea, la banda dentada y la electrónica de control durante el montaje.</figcaption>
+</figure>
+
+{% endif %}
 
 ## 7. Software
 
