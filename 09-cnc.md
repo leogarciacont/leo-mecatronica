@@ -282,6 +282,25 @@ La consola serial registra comandos de desplazamiento incremental en los ejes Y 
 </figure>
 
 
+### Programación y simulación de la trayectoria
+
+Para la prueba del cuadrado se preparó un programa en G-code con tres capas. Se utilizaron desplazamientos relativos (`G91`), unidades en milímetros (`G21`) y avance por minuto (`G94`). Cada capa contempla un incremento de 0.5 mm en Z y un recorrido cuadrado de 2 × 2 mm en X e Y, a una velocidad programada de 30 mm/min.
+
+{% assign cnc_archivos = site.static_files | map: "path" %}
+{% if cnc_archivos contains "/assets/cnc-avances/19608.jpg" %}
+<figure class="cnc-photo wide">
+<img src="{{ '/assets/cnc-avances/19608.jpg' | relative_url }}" alt="Editor de G-code con programa de tres capas para la prueba del cuadrado" loading="lazy" decoding="async">
+<figcaption>Código G de la trayectoria de prueba, organizado en tres capas.</figcaption>
+</figure>
+{% endif %}
+
+{% if cnc_archivos contains "/assets/cnc-avances/19609.jpg" %}
+<figure class="cnc-photo wide">
+<img src="{{ '/assets/cnc-avances/19609.jpg' | relative_url }}" alt="Visualización de la trayectoria cuadrada en OpenBuilds CONTROL" loading="lazy" decoding="async">
+<figcaption>Visualización de la trayectoria programada en OpenBuilds CONTROL antes de la ejecución.</figcaption>
+</figure>
+{% endif %}
+
 ## 8. Pruebas y resultados
 
 ### Prueba inicial de depósito de filamento
