@@ -145,7 +145,7 @@ La siguiente imagen muestra un modelo tridimensional adicional compartido para l
 
 ### Ensamble de la estructura superior
 
-La siguiente imagen presenta el estado de uno de los montajes realizados: perfiles verticales, travesaño, ruedas de guiado y un motor paso a paso. La integración definitiva del lápiz 3D y la conexión del sistema de control permanecen por documentar.
+La siguiente imagen presenta el estado de uno de los montajes realizados: perfiles verticales, travesaño, ruedas de guiado y un motor paso a paso. Las pruebas de comunicación y depósito de material se documentan en las secciones posteriores.
 
 <figure class="cnc-photo">
 <img src="{{ '/assets/img/cnc-07-ensamble-actual.jpg' | relative_url }}" alt="Estructura CNC con motor paso a paso y carro superior de ruedas" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
@@ -225,7 +225,7 @@ Antes de energizar el equipo se deberá comprobar el cableado, ajustar la limita
 
 ### Detalle de la transmisión y electrónica
 
-En la fotografía se aprecia el soporte impreso que sujeta la polea, la banda dentada GT2 sobre el perfil superior y la tarjeta de control con sus módulos y cableado. Esta evidencia documenta el montaje de los componentes, pero no confirma todavía la calibración ni las pruebas de movimiento de los tres ejes.
+En la fotografía se aprecia el soporte impreso que sujeta la polea, la banda dentada GT2 sobre el perfil superior y la tarjeta de control con sus módulos y cableado. Esta evidencia documenta el montaje de los componentes, sin confirmar por sí sola la calibración de los tres ejes.
 
 <figure class="cnc-photo">
 <img src="{{ '/assets/cnc-avances/IMG-20261202-WA0021.jpg' | relative_url }}" alt="Soporte de la polea, banda dentada y tarjeta de control CNC en el montaje" loading="lazy" decoding="async">
@@ -234,7 +234,7 @@ En la fotografía se aprecia el soporte impreso que sujeta la polea, la banda de
 
 ## 7. Software
 
-El sistema de control se desarrollará mediante **Arduino IDE, GRBL 1.1 y OpenBuilds CONTROL**.
+El sistema de control utiliza **Arduino IDE, GRBL 1.1 y OpenBuilds CONTROL**.
 
 ### 7.1 Arduino IDE
 
@@ -245,7 +245,7 @@ Arduino IDE sirve para cargar el firmware en el Arduino UNO. El procedimiento pr
 3. Instalar GRBL en la versión que se utilizará.
 4. Abrir el ejemplo de carga, normalmente **Archivo → Ejemplos → grbl → GrblUpload**, y cargarlo en la placa.
 
-Este procedimiento se completará y documentará cuando se verifique la comunicación real con la CNC.
+La comunicación con el controlador se documenta en las evidencias de OpenBuilds CONTROL.
 
 ### 7.2 GRBL 1.1
 
@@ -255,7 +255,7 @@ Entre los parámetros que será necesario configurar están los **pasos por mil�
 
 ### 7.3 OpenBuilds CONTROL
 
-**OpenBuilds CONTROL** permitirá comunicarse con la máquina para:
+**OpenBuilds CONTROL** permite comunicarse con la máquina para:
 
 - Establecer conexión con el Arduino y GRBL.
 - Mover manualmente los ejes X, Y y Z.
@@ -263,27 +263,58 @@ Entre los parámetros que será necesario configurar están los **pasos por mil�
 - Ajustar parámetros de funcionamiento.
 - Cargar y ejecutar archivos G-code con las trayectorias previstas.
 
-Antes de ejecutar una figura completa se harán desplazamientos cortos de prueba, con la herramienta retirada o asegurada, para verificar que los movimientos sean correctos.
+Se enviaron órdenes de desplazamiento incremental como parte de las pruebas de control.
 
-## 8. Pruebas y resultados pendientes
+### Evidencia de conexión y control
 
-Las fotografías muestran avances concretos en la **fabricación y el ensamble mecánico**, pero no bastan para afirmar que el control automático o la impresión multicapa ya se hayan completado.
+Se estableció comunicación con el controlador a través del puerto **COM6** en OpenBuilds CONTROL v1.0.390 y se cargó el archivo de trayectoria `CUADRADO PRUEBA.nc`.
 
-Los siguientes pasos serán:
+<figure class="cnc-photo wide">
+<img src="{{ '/assets/cnc-avances/IMG-20261203-WA0008.jpg' | relative_url }}" alt="OpenBuilds CONTROL conectado a COM6 con archivo de prueba cargado" loading="lazy" decoding="async">
+<figcaption>Interfaz de OpenBuilds CONTROL durante la preparación de la trayectoria de prueba.</figcaption>
+</figure>
 
-1. Verificar el alineamiento de perfiles, guías y soportes.
-2. Revisar el movimiento de los carros y la transmisión de cada eje.
-3. Conectar y probar los motores con la CNC Shield y los drivers.
-4. Configurar GRBL y validar desplazamientos conocidos.
-5. Instalar el lápiz 3D, ajustar la altura de la punta y realizar trayectorias simples.
-6. Evaluar el depósito de filamento y ajustar la separación entre capas.
-7. Registrar resultados y agregar fotografías de las pruebas.
+La consola serial registra comandos de desplazamiento incremental en los ejes Y y Z, con respuestas `ok` del controlador. Por ejemplo, `$J=G91 G21 Z0.1 F60` solicita un desplazamiento relativo de 0.1 mm en Z a 60 mm/min. Estas respuestas confirman la recepción de las órdenes, aunque no sustituyen una medición física de la precisión.
 
-## Conclusión provisional
+<figure class="cnc-photo wide">
+<img src="{{ '/assets/cnc-avances/IMG-20261203-WA0009.jpg' | relative_url }}" alt="Consola de GRBL con comandos de desplazamiento incremental y respuestas ok" loading="lazy" decoding="async">
+<figcaption>Registro de comunicación y comandos de movimiento en los ejes Y y Z.</figcaption>
+</figure>
 
-La construcción de esta CNC permite relacionar **diseño mecánico, fabricación digital, electrónica de control y programación** en un mismo proyecto. Los avances actuales muestran el paso de los modelos y los materiales a una estructura física con soportes, ruedas, transmisión y elementos impresos en 3D.
 
-El siguiente objetivo será integrar el control de los tres ejes y adaptar el lápiz 3D para formar figuras mediante trayectorias y capas de filamento. Los resultados de funcionamiento se añadirán una vez que se hayan probado.
+## 8. Pruebas y resultados
+
+### Prueba inicial de depósito de filamento
+
+Se realizó una prueba preliminar de depósito de material con el lápiz 3D. En el resultado se observan dos trazos de filamento morado y acumulaciones de material en sus extremos. Esto permite identificar aspectos por mejorar, como la coordinación entre avance y extrusión, la altura de la punta y la uniformidad del trazo.
+
+<figure class="cnc-photo">
+<img src="{{ '/assets/cnc-avances/IMG-20261203-WA0005.jpg' | relative_url }}" alt="Trazos de filamento morado depositados sobre la superficie de trabajo" loading="lazy" decoding="async">
+<figcaption>Resultado preliminar del depósito de filamento; se observan trazos y acumulaciones en los extremos.</figcaption>
+</figure>
+
+### Video de prueba de funcionamiento
+
+<figure class="cnc-photo wide">
+<video controls playsinline preload="metadata" style="display:block;width:100%;height:auto;max-height:650px;background:#10151b;border-radius:12px">
+<source src="{{ '/assets/cnc-avances/VID-20261203-WA0006.mp4' | relative_url }}" type="video/mp4">
+Tu navegador no puede reproducir el archivo.
+</video>
+<figcaption>Registro audiovisual de las pruebas de funcionamiento de la CNC, conservado sin recompresión.</figcaption>
+</figure>
+
+### Ajustes posteriores
+
+- Calibrar los desplazamientos de los tres ejes mediante mediciones físicas.
+- Ajustar la altura del lápiz y coordinar la velocidad de avance con el depósito de filamento.
+- Mejorar la uniformidad del trazo y la repetibilidad de las trayectorias.
+- Validar la fabricación por capas antes de considerar terminada la impresión tridimensional.
+
+## Conclusión
+
+La construcción de esta CNC permitió integrar diseño mecánico, fabricación digital, electrónica y programación. Se documentó el ensamble de la estructura, la comunicación con el controlador mediante OpenBuilds CONTROL y una prueba preliminar de depósito de filamento.
+
+Las pruebas permiten identificar oportunidades de mejora en la precisión del movimiento y la uniformidad del material depositado. La fabricación multicapa requiere todavía una validación adicional.
 
 **Autor:** Leonardo García Contreras  
 **Área:** Ingeniería en Mecatrónica · diseño mecánico · electrónica · impresión 3D  
