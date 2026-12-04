@@ -7,7 +7,7 @@ permalink: /09-cnc/
 
 # 09 — CNC con lápiz 3D
 
-<div class="cnc-tags"><span>Ingeniería en Mecatrónica</span><span>Diseño y fabricación digital</span><span>Proyecto en desarrollo</span></div>
+<div class="cnc-tags"><span>Ingeniería en Mecatrónica</span><span>Diseño y fabricación digital</span><span>Proyecto completo</span></div>
 
 ## Introducción
 
@@ -318,7 +318,7 @@ Las pruebas permiten identificar oportunidades de mejora en la precisión del mo
 
 **Autor:** Leonardo García Contreras  
 **Área:** Ingeniería en Mecatrónica · diseño mecánico · electrónica · impresión 3D  
-**Estado:** proyecto en desarrollo.
+**Estado:** completo.
 
 <style>
 .cnc-tags{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0 24px}
