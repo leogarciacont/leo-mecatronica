@@ -303,6 +303,16 @@ Tu navegador no puede reproducir el archivo.
 <figcaption>Registro audiovisual de las pruebas de funcionamiento de la CNC, conservado sin recompresión.</figcaption>
 </figure>
 
+### Video adicional de funcionamiento
+
+<figure class="cnc-photo wide">
+<video controls playsinline preload="metadata" style="display:block;width:100%;height:auto;max-height:650px;background:#10151b;border-radius:12px">
+<source src="{{ '/assets/cnc-avances/VID-20261203-WA0015.mp4' | relative_url }}" type="video/mp4">
+Tu navegador no puede reproducir el archivo.
+</video>
+<figcaption>Registro adicional del funcionamiento de la CNC.</figcaption>
+</figure>
+
 ### Ajustes posteriores
 
 - Calibrar los desplazamientos de los tres ejes mediante mediciones físicas.
