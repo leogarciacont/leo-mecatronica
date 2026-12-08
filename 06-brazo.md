@@ -241,6 +241,40 @@ Primero se definieron los movimientos necesarios: giro de base, altura, movimien
 
 Las piezas se unieron mediante puntos de giro y tornillería, procurando que cada articulación pudiera moverse sin trabarse.
 
+### Croquis de las piezas en SolidWorks
+
+Antes de fabricar el brazo, las piezas se distribuyeron en un croquis acotado de **SolidWorks**, incluyendo placas, perfiles, orificios para articulaciones y elementos de soporte. El modelo digital ayudó a organizar la geometría de los componentes que después se cortarían y ensamblarían.
+
+<figure class="robot-photo" style="max-width:820px;margin:18px auto 28px;text-align:center">
+<img src="{{ '/assets/img/brazo-croquis-solidworks-2026-1.jpg' | relative_url }}" alt="Captura del croquis acotado del brazo robótico en SolidWorks" loading="lazy" decoding="async" style="width:100%;max-height:650px;object-fit:contain;border-radius:12px;border:1px solid #d7dce1;background:#f5f7f8" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div style="display:none;padding:24px 15px;border:1px dashed #aec3cf;border-radius:10px;color:#536b79">Fotografía pendiente de subir: <code>brazo-croquis-solidworks-2026-1.jpg</code></div>
+<figcaption style="font-size:.91rem;color:#5a6973;margin-top:9px;line-height:1.5">Croquis de las piezas del brazo robótico en SolidWorks, con medidas y perforaciones para sus articulaciones.</figcaption>
+</figure>
+
+### Fabricación y preparación de piezas de MDF
+
+Tras la etapa de diseño se obtuvieron piezas de MDF con perforaciones y bordes trabajados. La fotografía documenta una fase del trabajo en taller, antes de incorporarlas al mecanismo del brazo.
+
+<figure class="robot-photo" style="max-width:820px;margin:18px auto 28px;text-align:center">
+<img src="{{ '/assets/cnc-avances/IMG-20260929-WA0019.jpg' | relative_url }}" alt="Piezas de MDF con agujeros y herramientas de fabricación sobre una mesa de taller" loading="lazy" decoding="async" style="width:100%;max-height:650px;object-fit:contain;border-radius:12px;border:1px solid #d7dce1;background:#f5f7f8" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div style="display:none;padding:24px 15px;border:1px dashed #aec3cf;border-radius:10px;color:#536b79">Fotografía pendiente de subir: <code>IMG-20260929-WA0019.jpg</code></div>
+<figcaption style="font-size:.91rem;color:#5a6973;margin-top:9px;line-height:1.5">Piezas de MDF, herramientas y elementos de unión durante la preparación mecánica del brazo.</figcaption>
+</figure>
+
+{% assign brazo_media = site.static_files | map: "path" %}
+{% if brazo_media contains "/assets/videos/19381.mp4" %}
+
+### Video del corte de las piezas de MDF
+
+<video class="media-frame" controls playsinline preload="metadata">
+  <source src="{{ '/assets/videos/19381.mp4' | relative_url }}" type="video/mp4">
+  Tu navegador no puede reproducir este video.
+</video>
+
+<p class="caption">Registro del corte de las piezas de MDF del brazo robótico. Video original, sin recompresión.</p>
+
+{% endif %}
+
 ## 2. Montaje de los servomotores
 
 Se instalaron cuatro servomotores:
@@ -259,6 +293,26 @@ Se colocaron cuatro potenciómetros en la base de control. Cada uno funciona com
 ## 4. Cableado
 
 La protoboard se utilizó para distribuir alimentación y tierra. Los jumpers macho–macho y macho–hembra permitieron conectar los potenciómetros, los servos y el Arduino.
+
+### Esquema de los cuatro servomotores
+
+El diagrama ilustra un **Arduino UNO, cuatro potenciómetros y cuatro servomotores**. Cada potenciómetro proporciona una señal analógica para controlar un servo de manera independiente. Este esquema es una referencia visual del circuito; las conexiones y la alimentación deben comprobarse en el montaje real.
+
+<figure class="robot-photo" style="max-width:820px;margin:18px auto 28px;text-align:center">
+<img src="{{ '/assets/img/brazo-diagrama-4-servos-2026.jpg' | relative_url }}" alt="Diagrama de conexión de Arduino UNO con cuatro servos, cuatro potenciómetros y protoboard" loading="lazy" decoding="async" style="width:100%;max-height:650px;object-fit:contain;border-radius:12px;border:1px solid #d7dce1;background:#f5f7f8" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div style="display:none;padding:24px 15px;border:1px dashed #aec3cf;border-radius:10px;color:#536b79">Fotografía pendiente de subir: <code>brazo-diagrama-4-servos-2026.jpg</code></div>
+<figcaption style="font-size:.91rem;color:#5a6973;margin-top:9px;line-height:1.5">Esquema de referencia de Arduino con cuatro servomotores y cuatro potenciómetros.</figcaption>
+</figure>
+
+### Evidencia del cableado físico
+
+En la siguiente fotografía se observa el Arduino conectado a una protoboard por medio de varios cables, utilizado durante las pruebas de conexiones y control de los servos.
+
+<figure class="robot-photo" style="max-width:820px;margin:18px auto 28px;text-align:center">
+<img src="{{ '/assets/img/brazo-cableado-arduino-2026-1.jpg' | relative_url }}" alt="Arduino UNO con conexiones mediante cables multicolores y protoboard durante las pruebas" loading="lazy" decoding="async" style="width:100%;max-height:650px;object-fit:contain;border-radius:12px;border:1px solid #d7dce1;background:#f5f7f8" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div style="display:none;padding:24px 15px;border:1px dashed #aec3cf;border-radius:10px;color:#536b79">Fotografía pendiente de subir: <code>brazo-cableado-arduino-2026-1.jpg</code></div>
+<figcaption style="font-size:.91rem;color:#5a6973;margin-top:9px;line-height:1.5">Montaje del Arduino y protoboard con cables para las pruebas de control.</figcaption>
+</figure>
 
 ## 5. Programación
 

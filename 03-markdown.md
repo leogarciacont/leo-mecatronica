@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Semana 1.
+title: "03 · Semana 1"
 nav_order: 3
 ---
 
